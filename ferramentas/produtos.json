@@ -12,27 +12,33 @@
         },
         {
           "nome": "Óculos de Proteção",
-          "imagem": "img/produtos/epis--oculos-de-protecao.webp"
+          "imagem": "img/produtos/epis--oculos-de-protecao.webp",
+          "tags": "oculos seguranca epi"
         },
         {
           "nome": "Botina Nobuck",
-          "imagem": "img/produtos/epis--botina-nobuck.webp"
+          "imagem": "img/produtos/epis--botina-nobuck.webp",
+          "tags": "bota de seguranca calcado epi"
         },
         {
           "nome": "Protetor Facial",
-          "imagem": "img/produtos/epis--protetor-facial.webp"
+          "imagem": "img/produtos/epis--protetor-facial.webp",
+          "tags": "viseira epi"
         },
         {
           "nome": "Abafador Fone",
-          "imagem": "img/produtos/epis--abafador-fone.webp"
+          "imagem": "img/produtos/epis--abafador-fone.webp",
+          "tags": "protetor auricular ouvido epi"
         },
         {
           "nome": "Abafador Plug",
-          "imagem": "img/produtos/epis--abafador-plug.webp"
+          "imagem": "img/produtos/epis--abafador-plug.webp",
+          "tags": "protetor auricular ouvido epi"
         },
         {
           "nome": "Cintos de Segurança",
-          "imagem": "img/produtos/epis--cintos-de-seguranca.webp"
+          "imagem": "img/produtos/epis--cintos-de-seguranca.webp",
+          "tags": "cinturao talabarte altura epi"
         },
         {
           "nome": "Uniforme",
@@ -40,35 +46,43 @@
         },
         {
           "nome": "Capacete MSA",
-          "imagem": "img/produtos/epis--capacete-msa.webp"
+          "imagem": "img/produtos/epis--capacete-msa.webp",
+          "tags": "epi protecao cabeca"
         },
         {
           "nome": "Luvas",
-          "imagem": "img/produtos/epis--luvas.webp"
+          "imagem": "img/produtos/epis--luvas.webp",
+          "tags": "luva nitrilica latex vaqueta epi"
         },
         {
           "nome": "Botina Couro",
-          "imagem": "img/produtos/epis--botina-couro.webp"
+          "imagem": "img/produtos/epis--botina-couro.webp",
+          "tags": "bota de seguranca calcado epi"
         },
         {
           "nome": "Capa de Chuva",
-          "imagem": "img/produtos/epis--capa-de-chuva.webp"
+          "imagem": "img/produtos/epis--capa-de-chuva.webp",
+          "tags": "impermeavel epi"
         },
         {
           "nome": "Sapato Ocupacional",
-          "imagem": "img/produtos/epis--sapato-ocupacional.webp"
+          "imagem": "img/produtos/epis--sapato-ocupacional.webp",
+          "tags": "calcado de seguranca epi"
         },
         {
-          "nome": "Respirador Com Um ou Dois Filtros",
-          "imagem": "img/produtos/epis--respirador-com-um-ou-dois-filtros.webp"
+          "nome": "Respirador com Um ou Dois Filtros",
+          "imagem": "img/produtos/epis--respirador-com-um-ou-dois-filtros.webp",
+          "tags": "mascara respiratoria epi"
         },
         {
-          "nome": "Máscara Com e Sem Válvula",
-          "imagem": "img/produtos/epis--mascara-com-e-sem-valvula.webp"
+          "nome": "Máscara com e sem Válvula",
+          "imagem": "img/produtos/epis--mascara-com-e-sem-valvula.webp",
+          "tags": "pff2 respirador epi"
         },
         {
           "nome": "Botas de Borracha",
-          "imagem": "img/produtos/epis--botas-de-borracha.webp"
+          "imagem": "img/produtos/epis--botas-de-borracha.webp",
+          "tags": "galocha bota pvc impermeavel epi"
         }
       ]
     },
@@ -80,15 +94,18 @@
       "produtos": [
         {
           "nome": "Cones",
-          "imagem": "img/produtos/sinalizacao--cones.webp"
+          "imagem": "img/produtos/sinalizacao--cones.webp",
+          "tags": "cone sinalizacao transito"
         },
         {
           "nome": "Pedestal",
-          "imagem": "img/produtos/sinalizacao--pedestal.webp"
+          "imagem": "img/produtos/sinalizacao--pedestal.webp",
+          "tags": "pedestal para corrente organizador de fila"
         },
         {
           "nome": "Corrente",
-          "imagem": "img/produtos/sinalizacao--corrente.webp"
+          "imagem": "img/produtos/sinalizacao--corrente.webp",
+          "tags": "corrente plastica zebrada"
         },
         {
           "nome": "Protetor Para-Choque",
@@ -99,7 +116,7 @@
           "imagem": "img/produtos/sinalizacao--placas-fotoluminescentes.webp"
         },
         {
-          "nome": "Placas de sinalização",
+          "nome": "Placas de Sinalização",
           "imagem": "img/produtos/sinalizacao--placas-de-sinalizacao.webp"
         },
         {
@@ -153,11 +170,13 @@
         },
         {
           "nome": "Piso Tátil",
-          "imagem": "img/produtos/pisos-e-tapetes--piso-tatil.webp"
+          "imagem": "img/produtos/pisos-e-tapetes--piso-tatil.webp",
+          "tags": "piso para deficiente visual acessibilidade"
         },
         {
           "nome": "Piso Tátil Vinílico (Alerta e Direcional)",
-          "imagem": "img/produtos/pisos-e-tapetes--piso-tatil-vinilico-alerta-e-direcional.webp"
+          "imagem": "img/produtos/pisos-e-tapetes--piso-tatil-vinilico-alerta-e-direcional.webp",
+          "tags": "piso para deficiente visual acessibilidade"
         },
         {
           "nome": "Pisos de Borracha",
@@ -169,7 +188,8 @@
         },
         {
           "nome": "Tatames",
-          "imagem": "img/produtos/pisos-e-tapetes--tatames.webp"
+          "imagem": "img/produtos/pisos-e-tapetes--tatames.webp",
+          "tags": "tatame eva"
         },
         {
           "nome": "Tapete Nomad",
@@ -205,7 +225,7 @@
           "imagem": "img/produtos/fitas--fita-antiderrapante.webp"
         },
         {
-          "nome": "Fita Antiderrapante Com Faixa Fluorescente",
+          "nome": "Fita Antiderrapante com Faixa Fluorescente",
           "imagem": "img/produtos/fitas--fita-antiderrapante-com-faixa-fluorescente.webp"
         },
         {
@@ -214,7 +234,8 @@
         },
         {
           "nome": "Fita Silver Tape",
-          "imagem": "img/produtos/fitas--fita-silver-tape.webp"
+          "imagem": "img/produtos/fitas--fita-silver-tape.webp",
+          "tags": "silvertape fita prata"
         },
         {
           "nome": "Fita Adesiva Colorida",
@@ -241,7 +262,7 @@
           "imagem": "img/produtos/fitas--fita-aluminizada.webp"
         },
         {
-          "nome": "Fita Dupla Face Vhb",
+          "nome": "Fita Dupla Face VHB",
           "imagem": "img/produtos/fitas--fita-dupla-face-vhb.webp"
         },
         {
@@ -253,7 +274,7 @@
           "imagem": "img/produtos/fitas--fita-esponjosa-adesiva.webp"
         },
         {
-          "nome": "Fita isolante",
+          "nome": "Fita Isolante",
           "imagem": "img/produtos/fitas--fita-isolante.webp"
         }
       ]
@@ -266,7 +287,8 @@
       "produtos": [
         {
           "nome": "Mangueira Multicombustível / Gás GLP",
-          "imagem": "img/produtos/mangueiras--mangueira-multicombustivel-gas-glp.webp"
+          "imagem": "img/produtos/mangueiras--mangueira-multicombustivel-gas-glp.webp",
+          "tags": "mangueira de gas fogao"
         },
         {
           "nome": "Mangueira Cristal",
@@ -277,7 +299,7 @@
           "imagem": "img/produtos/mangueiras--mangueira-pt300.webp"
         },
         {
-          "nome": "Mangueira Silicone",
+          "nome": "Mangueira de Silicone",
           "imagem": "img/produtos/mangueiras--mangueira-silicone.webp"
         },
         {
@@ -285,7 +307,7 @@
           "imagem": "img/produtos/mangueiras--mangueira-trancada.webp"
         },
         {
-          "nome": "Acessórios para compressor",
+          "nome": "Acessórios para Compressor",
           "imagem": "img/produtos/mangueiras--acessorios-para-compressor.webp"
         },
         {
@@ -317,7 +339,7 @@
           "imagem": "img/produtos/rodas-e-rodizios--roda-direcional-de-nylon.webp"
         },
         {
-          "nome": "Rodinha Gel Silicone",
+          "nome": "Rodinha de Gel de Silicone",
           "imagem": "img/produtos/rodas-e-rodizios--rodinha-gel-silicone.webp"
         },
         {
@@ -353,7 +375,7 @@
           "imagem": "img/produtos/rodas-e-rodizios--roda-macica-350x4-250x4.webp"
         },
         {
-          "nome": "Roda 8” , 9” e 10”",
+          "nome": "Roda 8”, 9” e 10”",
           "imagem": "img/produtos/rodas-e-rodizios--roda-8-9-e-10.webp"
         },
         {
@@ -414,7 +436,8 @@
         },
         {
           "nome": "Rodízio para Andaime",
-          "imagem": "img/produtos/rodas-e-rodizios--rodizio-para-andaime.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--rodizio-para-andaime.webp",
+          "tags": "roda andaime"
         },
         {
           "nome": "Suporte para Roda de Rodízio",
@@ -442,7 +465,8 @@
         },
         {
           "nome": "Vassoura de Piaçava (várias chapas)",
-          "imagem": "img/produtos/material-de-limpeza--vassoura-de-piacava-varias-chapas.webp"
+          "imagem": "img/produtos/material-de-limpeza--vassoura-de-piacava-varias-chapas.webp",
+          "tags": "piacava"
         },
         {
           "nome": "Vassoura Pelo Sintético",
@@ -454,11 +478,13 @@
         },
         {
           "nome": "Mop Completo e Refil",
-          "imagem": "img/produtos/material-de-limpeza--mop-completo-e-refil.webp"
+          "imagem": "img/produtos/material-de-limpeza--mop-completo-e-refil.webp",
+          "tags": "esfregao"
         },
         {
           "nome": "Mop",
-          "imagem": "img/produtos/material-de-limpeza--mop.webp"
+          "imagem": "img/produtos/material-de-limpeza--mop.webp",
+          "tags": "esfregao"
         },
         {
           "nome": "Esponjas Abrasivas",
@@ -473,11 +499,11 @@
           "imagem": "img/produtos/material-de-limpeza--refil-rodo-esponja.webp"
         },
         {
-          "nome": "Rodo Alumínio",
+          "nome": "Rodo de Alumínio",
           "imagem": "img/produtos/material-de-limpeza--rodo-aluminio.webp"
         },
         {
-          "nome": "Refil Para Rodo Alumínio",
+          "nome": "Refil para Rodo de Alumínio",
           "imagem": "img/produtos/material-de-limpeza--refil-para-rodo-aluminio.webp"
         },
         {
@@ -555,7 +581,7 @@
           "imagem": "img/produtos/espumas-e-enchimentos--almofada-casca-de-ovo.webp"
         },
         {
-          "nome": "Acrilom",
+          "nome": "Acrilon",
           "imagem": "img/produtos/espumas-e-enchimentos--acrilom.webp"
         },
         {
@@ -568,7 +594,8 @@
         },
         {
           "nome": "Pérolas de Isopor",
-          "imagem": "img/produtos/espumas-e-enchimentos--perolas-de-isopor.webp"
+          "imagem": "img/produtos/espumas-e-enchimentos--perolas-de-isopor.webp",
+          "tags": "bolinha de isopor enchimento puff"
         },
         {
           "nome": "Colchonete",
@@ -592,7 +619,8 @@
       "produtos": [
         {
           "nome": "Plástico Bolha",
-          "imagem": "img/produtos/plasticos-e-embalagens--plastico-bolha.webp"
+          "imagem": "img/produtos/plasticos-e-embalagens--plastico-bolha.webp",
+          "tags": "plastico bolha embalagem"
         },
         {
           "nome": "Papelão Ondulado",
@@ -624,7 +652,8 @@
         },
         {
           "nome": "Filme Stretch",
-          "imagem": "img/produtos/plasticos-e-embalagens--filme-stretch.webp"
+          "imagem": "img/produtos/plasticos-e-embalagens--filme-stretch.webp",
+          "tags": "strech filme pvc embalagem"
         }
       ]
     },
@@ -640,7 +669,8 @@
         },
         {
           "nome": "Contentor 120 e 240 L",
-          "imagem": "img/produtos/lixeiras--contentor-120-e-240-l.webp"
+          "imagem": "img/produtos/lixeiras--contentor-120-e-240-l.webp",
+          "tags": "lixeira grande container condominio"
         },
         {
           "nome": "Lixeira Tampa Flip 15 e 23 L",
@@ -763,19 +793,19 @@
           "imagem": "img/produtos/ferramentas--martelos.webp"
         },
         {
-          "nome": "Trena 20m",
+          "nome": "Trena 20 m",
           "imagem": "img/produtos/ferramentas--trena-20m.webp"
         },
         {
-          "nome": "Trena 3m",
+          "nome": "Trena 3 m",
           "imagem": "img/produtos/ferramentas--trena-3m.webp"
         },
         {
-          "nome": "Trena 50m",
+          "nome": "Trena 50 m",
           "imagem": "img/produtos/ferramentas--trena-50m.webp"
         },
         {
-          "nome": "Trena 5m",
+          "nome": "Trena 5 m",
           "imagem": "img/produtos/ferramentas--trena-5m.webp"
         }
       ]

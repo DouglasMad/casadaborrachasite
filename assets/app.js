@@ -59,11 +59,46 @@
       });
       dl.appendChild(li);
     });
+    updateSend();
+  }
+
+  /* ---------- retirar ou entregar ---------- */
+  var OPT = "cdb-orcamento-opcoes", LOJAS = window.CDB_LOJAS || {};
+  var modo = $("#drawer-modo"), bairro = $("#drawer-bairro"), bairroBox = $("#drawer-bairro-box");
+  var opts = {};
+  try { opts = JSON.parse(localStorage.getItem(OPT)) || {}; } catch (e) { opts = {}; }
+  if (modo && opts.modo) modo.value = opts.modo;
+  if (bairro && opts.bairro) bairro.value = opts.bairro;
+
+  function updateSend() {
+    if (!send) return;
+    var m = modo ? modo.value : "", b = bairro ? bairro.value.trim() : "";
+    var envio = m === "entrega" || m === "transportadora";
+    if (bairroBox) bairroBox.hidden = !envio;
+    var extra = "";
+    if (envio) extra = "\n\n" + (m === "entrega" ? "Entrega no Rio" : "Envio por transportadora") + (b ? " para: " + b : " (vou informar o endereço)");
+    else if (LOJAS[m]) extra = "\n\nVou retirar na " + LOJAS[m] + ".";
     var msg = "Olá! Vim pelo site da Casa da Borracha e gostaria de um orçamento:\n\n" +
       list.map(function (it) { return "• " + it.qtd + "x " + it.nome; }).join("\n") +
-      "\n\nAguardo retorno. Obrigado!";
-    if (send) send.href = waUrl(msg);
+      extra + "\n\nAguardo retorno. Obrigado!";
+    send.href = waUrl(msg);
   }
+  [modo, bairro].forEach(function (el) {
+    if (!el) return;
+    el.addEventListener("input", function () {
+      opts = { modo: modo ? modo.value : "", bairro: bairro ? bairro.value : "" };
+      try { localStorage.setItem(OPT, JSON.stringify(opts)); } catch (e) {}
+      updateSend();
+    });
+  });
+
+  /* ---------- medição de cliques no WhatsApp (Vercel Web Analytics) ---------- */
+  document.addEventListener("click", function (ev) {
+    var a = ev.target.closest('a[href^="https://wa.me/"]');
+    if (!a || typeof window.va !== "function") return;
+    var tipo = a.id === "drawer-send" ? "lista" : (a.getAttribute("data-wa") || "geral");
+    window.va("event", { name: "whatsapp", data: { tipo: tipo, pagina: location.pathname, itens: list.length } });
+  });
 
   document.addEventListener("click", function (ev) {
     var b = ev.target.closest("[data-add]");
@@ -83,11 +118,24 @@
 
   if (fab) fab.addEventListener("click", function () {
     if (list.length) openDrawer();
-    else window.open(waUrl("Olá! Vim pelo site e gostaria de um orçamento."), "_blank", "noopener");
+    else {
+      if (typeof window.va === "function") window.va("event", { name: "whatsapp", data: { tipo: "botao-flutuante", pagina: location.pathname, itens: 0 } });
+      window.open(waUrl("Olá! Vim pelo site e gostaria de um orçamento."), "_blank", "noopener");
+    }
   });
   if (drawer) {
     $$("[data-close]", drawer).forEach(function (el) { el.addEventListener("click", closeDrawer); });
-    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !drawer.hidden) closeDrawer(); });
+    document.addEventListener("keydown", function (e) {
+      if (drawer.hidden) return;
+      if (e.key === "Escape") return closeDrawer();
+      if (e.key !== "Tab") return;
+      // mantém o foco do teclado dentro da gaveta enquanto ela está aberta
+      var f = $$("a[href], button, input, select", $(".drawer-panel", drawer)).filter(function (el) { return el.offsetParent !== null; });
+      if (!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    });
     var clr = $("#drawer-clear");
     if (clr) clr.addEventListener("click", function () { if (confirm("Limpar toda a lista de orçamento?")) { list = []; save(); render(); } });
   }
@@ -100,13 +148,19 @@
     var cards = $$(".card[data-busca]"), secs = $$("[data-cat]"), cnt = $("#count"), empty = $("#empty"), emptyWa = $("#empty-wa");
     var filter = function () {
       var terms = norm(q.value).split(/\s+/).filter(Boolean);
-      // tolera plural simples: "botas" encontra "bota"
-      terms = terms.map(function (t) { return t.length > 3 && /s$/.test(t) ? t.slice(0, -1) : t; });
-      var n = 0;
+      // tolera plural: "botas" encontra "bota", "colchões" encontra "colchão"
+      terms = terms.map(function (t) {
+        if (t.length > 4 && /oes$/.test(t)) return t.slice(0, -3) + "ao";
+        return t.length > 3 && /s$/.test(t) ? t.slice(0, -1) : t;
+      });
+      var seen = {}, n = 0;
       cards.forEach(function (c) {
         var txt = c.getAttribute("data-busca");
         var ok = terms.every(function (t) { return txt.indexOf(t) > -1; });
-        c.hidden = !ok; if (ok) n++;
+        c.hidden = !ok;
+        // produto que está em duas categorias conta uma vez só
+        var b = c.querySelector("[data-add]"), k = b ? b.getAttribute("data-add") : txt;
+        if (ok && !seen[k]) { seen[k] = 1; n++; }
       });
       secs.forEach(function (s) { s.hidden = !$$(".card", s).some(function (c) { return !c.hidden; }); });
       if (cnt) cnt.textContent = n + (n === 1 ? " produto" : " produtos");

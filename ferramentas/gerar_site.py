@@ -7,7 +7,7 @@ Saída: raiz do projeto (envie tudo para a hospedagem; a pasta ferramentas/ fica
 Para adicionar/editar produtos: edite ferramentas/produtos.json
 (coloque a foto em img/produtos/) e rode o script de novo.
 """
-import json, os, html, unicodedata, re
+import json, os, html, unicodedata, re, hashlib
 from urllib.parse import quote
 from datetime import date
 
@@ -19,17 +19,19 @@ DATA = json.load(open(os.path.join(ROOT, "ferramentas", "produtos.json"), encodi
 SITE_URL = "https://www.casadaborrachajpa.com.br"
 WHATS = "5521972545852"
 WHATS_FMT = "(21) 97254-5852"
+INSTAGRAM = "https://www.instagram.com/casadaborrachajpa/"
+INSTAGRAM_USER = "@casadaborrachajpa"
 LOJAS = [
     {
         "id": "anil", "nome": "Loja Anil",
-        "rua": "Estrada do Engenho D'Água, 154", "bairro": "Anil", "cep": "",
+        "rua": "Estrada do Engenho D'Água, 154", "bairro": "Anil", "cep": "22765-240",
         "tels": ["(21) 3882-3380"],
         "horario": [("Segunda a sexta", "8h às 18h"), ("Sábado", "8h às 13h")],
         "oh": ["Mo-Fr 08:00-18:00", "Sa 08:00-13:00"],
     },
     {
         "id": "tijuca", "nome": "Loja Tijuca",
-        "rua": "Rua Conde de Bonfim, 519 – Loja B", "bairro": "Tijuca", "cep": "",
+        "rua": "Rua Conde de Bonfim, 519 – Loja B", "bairro": "Tijuca", "cep": "20520-051",
         "tels": ["(21) 2268-5181", "(21) 2268-6988"],
         "horario": [("Segunda a sexta", "9h às 18h"), ("Sábado", "9h às 13h")],
         "oh": ["Mo-Fr 09:00-18:00", "Sa 09:00-13:00"],
@@ -42,7 +44,8 @@ DESTAQUES = [
 BUSCAS_RAPIDAS = ["Bota de borracha", "Fita antiderrapante", "Piso moeda", "Cones", "Rodízio", "Espuma"]
 
 CATS = DATA["categorias"]
-TOTAL = sum(len(c["produtos"]) for c in CATS)
+# produtos que aparecem em duas categorias (ex.: Espuma Expansiva) contam uma vez só
+TOTAL = len({p["nome"] for c in CATS for p in c["produtos"]})
 ANO = date.today().year
 
 e = lambda s: html.escape(str(s), quote=True)
@@ -57,7 +60,7 @@ def tel_link(t):
 
 
 def maps_query(l):
-    return f"{l['rua'].split(' – ')[0]}, {l['bairro']}, Rio de Janeiro - RJ"
+    return f"{l['rua'].split(' – ')[0]}, {l['bairro']}, Rio de Janeiro - RJ, {l['cep']}"
 
 
 def norm(s):
@@ -80,12 +83,83 @@ I = {
     "check": '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>',
     "list": '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M9 12h6M9 16h6"/></svg>',
     "menu": '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>',
+    "ig": '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>',
     "x": '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>',
 }
 
 
 # ---------------------------------------------------------------- partes comuns
-def head(title, desc, path, extra=""):
+def asset_v(rel):
+    """Versão curta (hash) do arquivo, para o navegador baixar de novo quando ele mudar."""
+    with open(os.path.join(ROOT, rel), "rb") as f:
+        return hashlib.md5(f.read()).hexdigest()[:8]
+
+
+def make_og_images():
+    """Gera as imagens de prévia (WhatsApp/Facebook), 1200x630 em JPG. Precisa do Pillow (pip install pillow)."""
+    try:
+        from PIL import Image, ImageDraw, ImageFont
+    except ImportError:
+        print("Aviso: Pillow não instalado — imagens de prévia (img/og/) não foram atualizadas.")
+        return
+    W, H, NAVY, YEL = 1200, 630, (10, 31, 92), (255, 194, 26)
+    os.makedirs(os.path.join(ROOT, "img", "og"), exist_ok=True)
+    mascote = Image.open(os.path.join(ROOT, "assets", "mascote.png")).convert("RGBA")
+
+    def font(size, bold=True):
+        for f in (["arialbd.ttf", "DejaVuSans-Bold.ttf", "LiberationSans-Bold.ttf"] if bold
+                  else ["arial.ttf", "DejaVuSans.ttf", "LiberationSans-Regular.ttf"]):
+            for d in ("", "C:/Windows/Fonts/", "/usr/share/fonts/truetype/dejavu/", "/usr/share/fonts/truetype/liberation/"):
+                try:
+                    return ImageFont.truetype(d + f, size)
+                except OSError:
+                    pass
+        return ImageFont.load_default()
+
+    def wrap(d, text, f, maxw):
+        lines, cur = [], ""
+        for w in text.split():
+            t = (cur + " " + w).strip()
+            if d.textlength(t, font=f) <= maxw or not cur:
+                cur = t
+            else:
+                lines.append(cur); cur = w
+        return lines + [cur]
+
+    def base(titulo, maxw):
+        im = Image.new("RGB", (W, H), NAVY)
+        d = ImageDraw.Draw(im)
+        for x in range(-H, W, 60):  # faixa zebrada amarela no rodapé
+            d.polygon([(x, H), (x + 30, H), (x + 30 + 24, H - 24), (x + 24, H - 24)], fill=YEL)
+        m = mascote.resize((96, 94), Image.LANCZOS)
+        im.paste(m, (60, 56), m)
+        d.text((172, 70), "CASA DA", font=font(30), fill=(255, 255, 255))
+        d.text((172, 102), "BORRACHA", font=font(40), fill=YEL)
+        y, f = 220, font(64)
+        for ln in wrap(d, titulo, f, maxw):
+            d.text((60, y), ln, font=f, fill=(255, 255, 255)); y += 76
+        d.text((60, y + 18), "Anil · Tijuca · Rio de Janeiro", font=font(28, False), fill=(200, 210, 235))
+        d.text((60, 520), "Orçamento pelo WhatsApp", font=font(30), fill=YEL)
+        return im
+
+    def card(im, src, box):
+        x, y, w, h = box
+        ImageDraw.Draw(im).rounded_rectangle((x, y, x + w, y + h), 28, fill=(255, 255, 255))
+        pic = Image.open(os.path.join(ROOT, src)).convert("RGB")
+        pic.thumbnail((w - 40, h - 40), Image.LANCZOS)
+        im.paste(pic, (x + (w - pic.width) // 2, y + (h - pic.height) // 2))
+
+    for c in CATS:
+        im = base(c["nome"], 520)
+        card(im, c["capa"], (660, 60, 480, 480))
+        im.save(os.path.join(ROOT, "img", "og", f"{c['slug']}.jpg"), quality=85)
+    im = base("Borracha, EPI e sinalização", 440)
+    card(im, "img/hero/epi.webp", (540, 40, 620, 268))
+    card(im, "img/hero/pisos.webp", (540, 322, 620, 268))
+    im.save(os.path.join(ROOT, "img", "og", "site.jpg"), quality=85)
+
+
+def head(title, desc, path, extra="", og="site"):
     canon = SITE_URL + "/" + ("" if path == "index.html" else path)
     return f"""<!doctype html>
 <html lang="pt-BR">
@@ -96,20 +170,38 @@ def head(title, desc, path, extra=""):
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{canon}">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Casa da Borracha">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{canon}">
-<meta property="og:image" content="{SITE_URL}/img/hero/epi.webp">
+<meta property="og:image" content="{SITE_URL}/img/og/{og}.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0a1f5c">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..100,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v={CSS_V}">
 {extra}</head>
 <body>
+{sprite()}
 """
+
+
+SPRITE_ICONS = ("wa", "plus")  # ícones repetidos em todos os cards viram <use>, deixando o HTML menor
+
+
+def sprite():
+    syms = "".join(I[k].replace("<svg ", f'<symbol id="i-{k}" ', 1).replace(' aria-hidden="true"', "").replace("</svg>", "</symbol>")
+                   for k in SPRITE_ICONS)
+    return f'<svg width="0" height="0" style="position:absolute" aria-hidden="true">{syms}</svg>'
+
+
+def use(k):
+    return f'<svg aria-hidden="true"><use href="#i-{k}"/></svg>'
 
 
 def header(active=""):
@@ -119,7 +211,7 @@ def header(active=""):
     return f"""<a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <div class="topbar">
   <div class="wrap topbar-in">
-    <span class="tb-item">{I['truck']} Entregamos em todo o Rio de Janeiro</span>
+    <span class="tb-item">{I['truck']} Entregamos em todo o Rio · Enviamos para todo o Brasil</span>
     <span class="tb-item tb-right">{I['phone']} Anil <a href="{tel_link(LOJAS[0]['tels'][0])}">{LOJAS[0]['tels'][0]}</a> · Tijuca <a href="{tel_link(LOJAS[1]['tels'][0])}">{LOJAS[1]['tels'][0]}</a></span>
   </div>
 </div>
@@ -146,7 +238,7 @@ def header(active=""):
 def footer():
     cats = "".join(f'<li><a href="{c["slug"]}.html">{e(c["nome"])}</a></li>' for c in CATS)
     lojas = "".join(
-        f'<li><strong>{e(l["nome"])}</strong><br>{e(l["rua"])} – {e(l["bairro"])}<br>'
+        f'<li><strong>{e(l["nome"])}</strong><br>{e(l["rua"])} – {e(l["bairro"])}<br>CEP {e(l["cep"])}<br>'
         + " / ".join(f'<a href="{tel_link(t)}">{t}</a>' for t in l["tels"]) + "</li>"
         for l in LOJAS)
     return f"""</main>
@@ -155,19 +247,22 @@ def footer():
   <div class="wrap footer-grid">
     <div class="footer-brand">
       <a class="brand brand-light" href="index.html"><img src="assets/mascote.png" alt="" width="44" height="43"><span class="brand-name">Casa da <b>Borracha</b></span></a>
-      <p>Borracha, EPIs, sinalização e materiais para empresas, condomínios, obras e para a sua casa. Duas lojas no Rio de Janeiro e entrega em todo o estado.</p>
+      <p>Borracha, EPIs, sinalização e materiais para empresas, condomínios, obras e para a sua casa. Duas lojas no Rio de Janeiro, entrega em todo o Rio e envio para todo o Brasil por transportadora.</p>
       <a class="btn btn-wa" href="{wa_link('Olá! Vim pelo site e gostaria de um orçamento.')}" target="_blank" rel="noopener">{I['wa']}<span>{WHATS_FMT}</span></a>
+      <a class="footer-ig" href="{INSTAGRAM}" target="_blank" rel="noopener">{I['ig']}<span>{INSTAGRAM_USER}</span></a>
     </div>
     <div><h3>Categorias</h3><ul class="footer-cats">{cats}</ul></div>
     <div><h3>Nossas lojas</h3><ul class="footer-lojas">{lojas}</ul></div>
   </div>
   <div class="wrap footer-bottom">
     <span>© {ANO} Casa da Borracha. Todos os direitos reservados.</span>
-    <span>Site por SP Suporte</span>
+    <span>Site por <a href="https://spsuporte.pt" target="_blank" rel="noopener">SP Suporte</a></span>
   </div>
 </footer>
 {quote_ui()}
-<script src="assets/app.js" defer></script>
+<script>window.va=window.va||function(){{(window.vaq=window.vaq||[]).push(arguments)}};</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<script src="assets/app.js?v={JS_V}" defer></script>
 </body>
 </html>
 """
@@ -187,6 +282,19 @@ def quote_ui():
     </header>
     <p class="drawer-hint">Monte sua lista e envie tudo de uma vez pelo WhatsApp. A gente responde com preços e disponibilidade.</p>
     <ul class="drawer-list" id="drawer-list"></ul>
+    <div class="drawer-opts">
+      <label for="drawer-modo">Como prefere receber?</label>
+      <select id="drawer-modo">
+        <option value="">Ainda não sei</option>
+        <option value="entrega">Entrega no Rio</option>
+        <option value="transportadora">Envio por transportadora (outras cidades)</option>
+        {''.join(f'<option value="{e(l["id"])}">Retirar na {e(l["nome"])}</option>' for l in LOJAS)}
+      </select>
+      <div class="drawer-bairro" id="drawer-bairro-box" hidden>
+        <label for="drawer-bairro">Bairro, cidade ou CEP da entrega</label>
+        <input id="drawer-bairro" type="text" autocomplete="postal-code" placeholder="Ex.: Jacarepaguá ou 22750-000">
+      </div>
+    </div>
     <div class="drawer-empty" id="drawer-empty">
       {I['list']}
       <p>Sua lista está vazia.<br>Toque em <b>+ Orçamento</b> nos produtos para adicionar.</p>
@@ -198,7 +306,7 @@ def quote_ui():
     </footer>
   </aside>
 </div>
-<script>window.CDB_WHATS="{WHATS}";</script>
+<script>window.CDB_WHATS="{WHATS}";window.CDB_LOJAS={json.dumps({l["id"]: l["nome"] for l in LOJAS}, ensure_ascii=False)};</script>
 """
 
 
@@ -207,14 +315,15 @@ def product_card(p, cat, show_cat=True, eager=False):
     det = f'<p class="card-det">{e(p["detalhe"])}</p>' if p.get("detalhe") else ""
     catlbl = f'<a class="card-cat" href="{cat["slug"]}.html">{e(cat["nome"])}</a>' if show_cat else ""
     load = "eager" if eager else "lazy"
-    return f"""<article class="card" data-busca="{e(norm(nome + ' ' + cat['nome'] + ' ' + p.get('detalhe', '')))}">
+    busca = " ".join([nome, cat["nome"], p.get("detalhe", ""), p.get("tags", "")])
+    return f"""<article class="card" data-busca="{e(norm(busca))}">
   <div class="card-img"><img src="{p['imagem']}" alt="{e(nome)}" width="600" height="600" loading="{load}" decoding="async"></div>
   <div class="card-body">
     {catlbl}
     <h3 class="card-title">{e(nome)}</h3>{det}
     <div class="card-actions">
-      <button class="btn-add" type="button" data-add="{e(nome)}">{I['plus']}<span>Orçamento</span></button>
-      <a class="btn-wa-sq" href="{wa_link(f'Olá! Vim pelo site e gostaria de um orçamento de: {nome}')}" target="_blank" rel="noopener" aria-label="Pedir {e(nome)} pelo WhatsApp" title="Pedir pelo WhatsApp">{I['wa']}</a>
+      <button class="btn-add" type="button" data-add="{e(nome)}">{use('plus')}<span>Orçamento</span></button>
+      <a class="btn-wa-sq" href="{wa_link(f'Olá! Vim pelo site e gostaria de um orçamento de: {nome}')}" target="_blank" rel="noopener" aria-label="Pedir {e(nome)} pelo WhatsApp" title="Pedir pelo WhatsApp" data-wa="produto">{use('wa')}</a>
     </div>
   </div>
 </article>"""
@@ -238,18 +347,21 @@ def page_index():
                 "@id": f"{SITE_URL}/#{l['id']}",
                 "name": f"Casa da Borracha – {l['bairro']}",
                 "url": SITE_URL + "/",
-                "image": f"{SITE_URL}/img/hero/epi.webp",
+                "image": f"{SITE_URL}/img/og/site.jpg",
+                "logo": f"{SITE_URL}/favicon.png",
+                "priceRange": "$$",
                 "telephone": "+55" + re.sub(r"\D", "", l["tels"][0]),
                 "address": {"@type": "PostalAddress", "streetAddress": l["rua"], "addressLocality": "Rio de Janeiro",
-                            "addressRegion": "RJ", "addressCountry": "BR"},
+                            "addressRegion": "RJ", "addressCountry": "BR", **({"postalCode": l["cep"]} if l["cep"] else {})},
                 "openingHours": l["oh"],
-                "areaServed": "Rio de Janeiro",
+                "areaServed": [{"@type": "City", "name": "Rio de Janeiro"}, {"@type": "Country", "name": "Brasil"}],
+                "sameAs": [INSTAGRAM],
             } for l in LOJAS
         ],
     }
     extra = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>\n'
     h = head("Casa da Borracha | Borracha, EPIs e Sinalização no Anil e na Tijuca – RJ",
-             f"Mais de {TOTAL - TOTAL % 10} produtos em borracha, EPIs, sinalização, pisos, fitas, mangueiras, rodízios e material de limpeza. Lojas no Anil e na Tijuca. Orçamento pelo WhatsApp e entrega em todo o Rio de Janeiro.",
+             f"Mais de {TOTAL - TOTAL % 10} produtos em borracha, EPIs, sinalização, pisos, fitas, mangueiras, rodízios e material de limpeza. Lojas no Anil e na Tijuca. Orçamento pelo WhatsApp, entrega em todo o Rio e envio para todo o Brasil.",
              "index.html", extra)
     h += header()
 
@@ -260,7 +372,7 @@ def page_index():
     <div class="hero-copy">
       <p class="eyebrow"><span class="dot"></span>Anil · Tijuca · Rio de Janeiro</p>
       <h1>Borracha, EPI e sinalização <span class="hl">no Rio de Janeiro.</span></h1>
-      <p class="lead">Mais de {TOTAL - TOTAL % 10} produtos em um só lugar, de pisos e tapetes de borracha a rodízios, mangueiras, fitas e equipamentos de proteção. Peça seu orçamento pelo WhatsApp e receba em todo o Rio.</p>
+      <p class="lead">Mais de {TOTAL - TOTAL % 10} produtos em um só lugar, de pisos e tapetes de borracha a rodízios, mangueiras, fitas e equipamentos de proteção. Peça seu orçamento pelo WhatsApp: entregamos em todo o Rio e enviamos para todo o Brasil por transportadora.</p>
       <div class="hero-ctas">
         <a class="btn btn-wa btn-lg" href="{wa_link('Olá! Vim pelo site e gostaria de um orçamento.')}" target="_blank" rel="noopener">{I['wa']}<span>Pedir orçamento</span></a>
         <a class="btn btn-ghost btn-lg" href="produtos.html"><span>Ver catálogo</span>{I['arrow']}</a>
@@ -275,7 +387,7 @@ def page_index():
       <figure class="ha ha-1"><img src="img/hero/epi.webp" alt="" width="555" height="300"></figure>
       <figure class="ha ha-2"><img src="img/hero/pisos.webp" alt="" width="535" height="300"></figure>
       <figure class="ha ha-3"><img src="img/hero/mangueiras.webp" alt="" width="590" height="300"></figure>
-      <div class="ha-badge">{I['truck']}<span><b>Entrega</b> em todo o RJ</span></div>
+      <div class="ha-badge">{I['truck']}<span><b>Entrega</b> no Rio e envio para todo o Brasil</span></div>
     </div>
   </div>
   <div class="hazard" aria-hidden="true"></div>
@@ -298,8 +410,8 @@ def page_index():
 <section class="benefits">
   <div class="wrap benefits-grid">
     <div class="benefit">{I['store']}<div><h3>Duas lojas físicas</h3><p>No Anil e na Tijuca, com pronta-entrega.</p></div></div>
-    <div class="benefit">{I['chat']}<div><h3>Orçamento rápido</h3><p>Mande sua lista pelo WhatsApp e receba preço na hora.</p></div></div>
-    <div class="benefit">{I['truck']}<div><h3>Entrega em todo o RJ</h3><p>Levamos até a sua empresa, obra ou casa.</p></div></div>
+    <div class="benefit">{I['chat']}<div><h3>Orçamento rápido</h3><p>Mande sua lista pelo WhatsApp e receba preço e prazo em poucos minutos, no horário comercial.</p></div></div>
+    <div class="benefit">{I['truck']}<div><h3>Entrega no Rio e envio para o Brasil</h3><p>Levamos até a sua empresa, obra ou casa no Rio, e enviamos para todo o país por transportadora.</p></div></div>
     <div class="benefit">{I['building']}<div><h3>Para empresas e condomínios</h3><p>Atendemos pedidos grandes e compras recorrentes.</p></div></div>
   </div>
 </section>
@@ -333,14 +445,14 @@ def page_index():
 
 <section class="section how">
   <div class="wrap how-grid">
-    <div class="how-photo"><img src="img/hero/entrega.webp" alt="Entregador da Casa da Borracha entregando uma caixa" width="575" height="300" loading="lazy"></div>
+    <div class="how-photo"><img src="img/hero/entrega.webp" alt="Entregador da Casa da Borracha entregando uma caixa" width="575" height="268" loading="lazy"></div>
     <div>
       <p class="kicker kicker-light">Como comprar</p>
       <h2>Do pedido à entrega, sem complicação</h2>
       <ol class="steps">
         <li><span class="step-n">1</span><div><h3>Monte sua lista</h3><p>Navegue pelo catálogo e toque em <b>+ Orçamento</b> nos itens que precisa.</p></div></li>
         <li><span class="step-n">2</span><div><h3>Envie pelo WhatsApp</h3><p>Sua lista vai pronta para o nosso atendimento. Respondemos com preço e prazo.</p></div></li>
-        <li><span class="step-n">3</span><div><h3>Receba ou retire</h3><p>Entregamos em todo o Rio de Janeiro, ou retire numa das nossas lojas.</p></div></li>
+        <li><span class="step-n">3</span><div><h3>Receba ou retire</h3><p>Entregamos em todo o Rio, enviamos para todo o Brasil por transportadora, ou retire numa das nossas lojas.</p></div></li>
       </ol>
       <a class="btn btn-wa btn-lg" href="{wa_link('Olá! Vim pelo site e gostaria de um orçamento.')}" target="_blank" rel="noopener">{I['wa']}<span>Falar com um vendedor</span></a>
     </div>
@@ -353,7 +465,7 @@ def page_index():
       <p class="kicker">Sobre nós</p>
       <h2>A loja de borracha e segurança do Rio</h2>
       <p>A <b>Casa da Borracha</b> é especializada em artigos de borracha, equipamentos de proteção individual, sinalização e materiais para o dia a dia de empresas, condomínios, obras e residências.</p>
-      <p>Com duas lojas no Rio de Janeiro, no <b>Anil</b> e na <b>Tijuca</b>, reunimos em um só lugar pisos e tapetes, rodas e rodízios, mangueiras, fitas, espumas, colas, lixeiras, estrados e material de limpeza. Atendimento direto, orçamento rápido pelo WhatsApp e entrega em todo o estado.</p>
+      <p>Com duas lojas no Rio de Janeiro, no <b>Anil</b> e na <b>Tijuca</b>, reunimos em um só lugar pisos e tapetes, rodas e rodízios, mangueiras, fitas, espumas, colas, lixeiras, estrados e material de limpeza. Atendimento direto, orçamento rápido pelo WhatsApp, entrega em todo o Rio e envio para todo o Brasil por transportadora.</p>
     </div>
     <ul class="about-list">
       {''.join(f'<li><a href="{c["slug"]}.html"><img src="{c["capa"]}" alt="" width="64" height="64" loading="lazy"><span>{e(c["nome"])}</span></a></li>' for c in CATS[:6])}
@@ -370,7 +482,7 @@ def page_index():
   <div class="store-map"><iframe title="Mapa – {e(l['nome'])}" src="https://maps.google.com/maps?q={q}&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
   <div class="store-body">
     <h3>{e(l['nome'])}</h3>
-    <p class="store-addr">{I['pin']}<span>{e(l['rua'])}<br>{e(l['bairro'])} – Rio de Janeiro/RJ</span></p>
+    <p class="store-addr">{I['pin']}<span>{e(l['rua'])}<br>{e(l['bairro'])} – Rio de Janeiro/RJ<br>CEP {e(l['cep'])}</span></p>
     <div class="store-hours">{I['clock']}<ul>{horas}</ul></div>
     <div class="store-actions">{tels}<a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query={q}" target="_blank" rel="noopener">{I['pin']}<span>Como chegar</span></a></div>
   </div>
@@ -409,7 +521,7 @@ def page_catalog(cat=None):
     cats = [cat] if cat else CATS
     if cat:
         title = f"{cat['nome']} | Casa da Borracha – Anil e Tijuca, RJ"
-        desc = f"{cat['descricao']} Orçamento pelo WhatsApp e entrega em todo o Rio de Janeiro."
+        desc = f"{cat['descricao']} Orçamento pelo WhatsApp, entrega em todo o Rio e envio para todo o Brasil."
         path = f"{cat['slug']}.html"
         h1, sub = cat["nome"], cat["descricao"]
         count = len(cat["produtos"])
@@ -419,7 +531,12 @@ def page_catalog(cat=None):
         path = "produtos.html"
         h1, sub = "Catálogo de produtos", "Monte sua lista de orçamento e envie tudo de uma vez pelo WhatsApp."
         count = TOTAL
-    h = head(title, desc, path) + header("produtos")
+    crumbs = [("Início", SITE_URL + "/"), ("Produtos", f"{SITE_URL}/produtos.html")] + ([(cat["nome"], f"{SITE_URL}/{path}")] if cat else [])
+    ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(crumbs)]}
+    extra = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'
+    og = cat["slug"] if cat and os.path.exists(os.path.join(ROOT, "img", "og", f"{cat['slug']}.jpg")) else "site"
+    h = head(title, desc, path, extra, og=og) + header("produtos")
     crumb = f'<a href="index.html">Início</a><span>/</span><a href="produtos.html">Produtos</a>' + (f'<span>/</span><span aria-current="page">{e(cat["nome"])}</span>' if cat else "")
     chips = f'<a class="chip{" is-on" if not cat else ""}" href="produtos.html">Todos <small>{TOTAL}</small></a>' + "".join(
         f'<a class="chip{" is-on" if cat and c["slug"] == cat["slug"] else ""}" href="{c["slug"]}.html">{e(c["nome"])} <small>{len(c["produtos"])}</small></a>'
@@ -489,7 +606,10 @@ def write(name, content):
 
 
 def main():
+    global CSS_V, JS_V
+    CSS_V, JS_V = asset_v("assets/style.css"), asset_v("assets/app.js")
     os.makedirs(OUT, exist_ok=True)
+    make_og_images()
     write("index.html", page_index())
     write("produtos.html", page_catalog())
     for c in CATS:
@@ -541,11 +661,18 @@ RewriteRule ^ferramentas/ - [F,L]
 """
     write(".htaccess", ht)
 
-    # mesmas regras para a Vercel (que ignora o .htaccess)
+    # mesmas regras para a Vercel (que ignora o .htaccess). A pasta ferramentas/ nem é publicada: ver .vercelignore
     vercel = {
-        "redirects": [{"source": "/ferramentas/:path*", "destination": "/404.html", "permanent": False}]
-        + [{"source": f"/crbst_{k}.html", "destination": "/" + v.replace("index.html", ""), "permanent": True} for k, v in old.items()],
+        "redirects": [{"source": f"/crbst_{k}.html", "destination": "/" + v.replace("index.html", ""), "permanent": True}
+                      for k, v in old.items()],
         "headers": [
+            {"source": "/(.*)", "headers": [
+                {"key": "X-Content-Type-Options", "value": "nosniff"},
+                {"key": "Referrer-Policy", "value": "strict-origin-when-cross-origin"},
+                {"key": "X-Frame-Options", "value": "SAMEORIGIN"},
+                {"key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()"},
+            ]},
+            # CSS/JS levam ?v=<hash> no link, então podem ficar em cache por bastante tempo
             {"source": "/(img|assets)/(.*)", "headers": [{"key": "Cache-Control", "value": "public, max-age=2592000"}]},
         ],
     }

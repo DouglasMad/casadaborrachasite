@@ -1,0 +1,4 @@
+# Não publicar na Vercel: ferramentas internas e configuração do Apache
+ferramentas/
+.htaccess
+.gitignore
