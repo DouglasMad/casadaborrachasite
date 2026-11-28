@@ -1,0 +1,47 @@
+# Casa da Borracha – configuração do servidor (Apache)
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+AddDefaultCharset UTF-8
+AddType image/webp .webp
+
+# --- Forçar HTTPS (ative depois de instalar o certificado SSL na hospedagem) ---
+# RewriteEngine On
+# RewriteCond %{HTTPS} off
+# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# --- Páginas do site antigo -> páginas novas ---
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# bloqueia acesso público à pasta de ferramentas
+RewriteRule ^ferramentas/ - [F,L]
+RewriteRule ^crbst_1\.html$ /index.html#lojas [NE,R=301,L]
+RewriteRule ^crbst_2\.html$ /index.html#sobre [NE,R=301,L]
+RewriteRule ^crbst_3\.html$ /sinalizacao.html [NE,R=301,L]
+RewriteRule ^crbst_4\.html$ /rodas-e-rodizios.html [NE,R=301,L]
+RewriteRule ^crbst_5\.html$ /mangueiras.html [NE,R=301,L]
+RewriteRule ^crbst_6\.html$ /epis.html [NE,R=301,L]
+RewriteRule ^crbst_7\.html$ /fitas.html [NE,R=301,L]
+RewriteRule ^crbst_8\.html$ /pisos-e-tapetes.html [NE,R=301,L]
+RewriteRule ^crbst_9\.html$ /colas.html [NE,R=301,L]
+RewriteRule ^crbst_10\.html$ /ferramentas.html [NE,R=301,L]
+RewriteRule ^crbst_11\.html$ /plasticos-e-embalagens.html [NE,R=301,L]
+RewriteRule ^crbst_12\.html$ /espumas-e-enchimentos.html [NE,R=301,L]
+RewriteRule ^crbst_13\.html$ /lixeiras.html [NE,R=301,L]
+RewriteRule ^crbst_14\.html$ /produtos.html [NE,R=301,L]
+RewriteRule ^crbst_15\.html$ /estrados.html [NE,R=301,L]
+RewriteRule ^crbst_16\.html$ /material-de-limpeza.html [NE,R=301,L]
+</IfModule>
+
+# --- Compressão e cache ---
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml application/xml text/plain
+</IfModule>
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType text/css "access plus 1 week"
+  ExpiresByType application/javascript "access plus 1 week"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>

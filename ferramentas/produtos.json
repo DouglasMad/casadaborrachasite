@@ -1,0 +1,784 @@
+{
+  "categorias": [
+    {
+      "slug": "epis",
+      "nome": "EPIs",
+      "descricao": "Botas, botinas, luvas, capacetes, protetores auriculares, máscaras e tudo para a segurança da sua equipe.",
+      "capa": "img/categorias/epis.webp",
+      "produtos": [
+        {
+          "nome": "Avental PVC",
+          "imagem": "img/produtos/epis--avental-pvc.webp"
+        },
+        {
+          "nome": "Óculos de Proteção",
+          "imagem": "img/produtos/epis--oculos-de-protecao.webp"
+        },
+        {
+          "nome": "Botina Nobuck",
+          "imagem": "img/produtos/epis--botina-nobuck.webp"
+        },
+        {
+          "nome": "Protetor Facial",
+          "imagem": "img/produtos/epis--protetor-facial.webp"
+        },
+        {
+          "nome": "Abafador Fone",
+          "imagem": "img/produtos/epis--abafador-fone.webp"
+        },
+        {
+          "nome": "Abafador Plug",
+          "imagem": "img/produtos/epis--abafador-plug.webp"
+        },
+        {
+          "nome": "Cintos de Segurança",
+          "imagem": "img/produtos/epis--cintos-de-seguranca.webp"
+        },
+        {
+          "nome": "Uniforme",
+          "imagem": "img/produtos/epis--uniforme.webp"
+        },
+        {
+          "nome": "Capacete MSA",
+          "imagem": "img/produtos/epis--capacete-msa.webp"
+        },
+        {
+          "nome": "Luvas",
+          "imagem": "img/produtos/epis--luvas.webp"
+        },
+        {
+          "nome": "Botina Couro",
+          "imagem": "img/produtos/epis--botina-couro.webp"
+        },
+        {
+          "nome": "Capa de Chuva",
+          "imagem": "img/produtos/epis--capa-de-chuva.webp"
+        },
+        {
+          "nome": "Sapato Ocupacional",
+          "imagem": "img/produtos/epis--sapato-ocupacional.webp"
+        },
+        {
+          "nome": "Respirador Com Um ou Dois Filtros",
+          "imagem": "img/produtos/epis--respirador-com-um-ou-dois-filtros.webp"
+        },
+        {
+          "nome": "Máscara Com e Sem Válvula",
+          "imagem": "img/produtos/epis--mascara-com-e-sem-valvula.webp"
+        },
+        {
+          "nome": "Botas de Borracha",
+          "imagem": "img/produtos/epis--botas-de-borracha.webp"
+        }
+      ]
+    },
+    {
+      "slug": "sinalizacao",
+      "nome": "Sinalização",
+      "descricao": "Cones, correntes, pedestais, placas, fitas de demarcação e protetores de coluna e para-choque.",
+      "capa": "img/categorias/sinalizacao.webp",
+      "produtos": [
+        {
+          "nome": "Cones",
+          "imagem": "img/produtos/sinalizacao--cones.webp"
+        },
+        {
+          "nome": "Pedestal",
+          "imagem": "img/produtos/sinalizacao--pedestal.webp"
+        },
+        {
+          "nome": "Corrente",
+          "imagem": "img/produtos/sinalizacao--corrente.webp"
+        },
+        {
+          "nome": "Protetor Para-Choque",
+          "imagem": "img/produtos/sinalizacao--protetor-para-choque.webp"
+        },
+        {
+          "nome": "Placas Fotoluminescentes",
+          "imagem": "img/produtos/sinalizacao--placas-fotoluminescentes.webp"
+        },
+        {
+          "nome": "Placas de sinalização",
+          "imagem": "img/produtos/sinalizacao--placas-de-sinalizacao.webp"
+        },
+        {
+          "nome": "Fita de Demarcação",
+          "imagem": "img/produtos/sinalizacao--fita-de-demarcacao.webp",
+          "detalhe": "Para demarcação de solo em galpões, estacionamentos e áreas de circulação."
+        },
+        {
+          "nome": "Protetor de Coluna",
+          "imagem": "img/produtos/sinalizacao--protetor-de-coluna.webp"
+        },
+        {
+          "nome": "Protetor de Coluna Colorido",
+          "imagem": "img/produtos/sinalizacao--protetor-de-coluna-colorido.webp"
+        },
+        {
+          "nome": "Manta de Proteção",
+          "imagem": "img/produtos/sinalizacao--manta-de-protecao.webp"
+        }
+      ]
+    },
+    {
+      "slug": "pisos-e-tapetes",
+      "nome": "Pisos e Tapetes",
+      "descricao": "Pisos de borracha e PVC, piso tátil, tatames, tapetes e cantoneiras.",
+      "capa": "img/categorias/pisos-e-tapetes.webp",
+      "produtos": [
+        {
+          "nome": "Cantoneira de Borracha",
+          "imagem": "img/produtos/pisos-e-tapetes--cantoneira-de-borracha.webp"
+        },
+        {
+          "nome": "Cantoneira de PVC Refletiva",
+          "imagem": "img/produtos/pisos-e-tapetes--cantoneira-de-pvc-refletiva.webp"
+        },
+        {
+          "nome": "Piso de Grão de Arroz",
+          "imagem": "img/produtos/pisos-e-tapetes--piso-de-grao-de-arroz.webp"
+        },
+        {
+          "nome": "Estrado de Borracha",
+          "imagem": "img/produtos/pisos-e-tapetes--estrado-de-borracha.webp"
+        },
+        {
+          "nome": "Piso Moeda",
+          "imagem": "img/produtos/pisos-e-tapetes--piso-moeda.webp"
+        },
+        {
+          "nome": "Piso Ripadão",
+          "imagem": "img/produtos/pisos-e-tapetes--piso-ripadao.webp"
+        },
+        {
+          "nome": "Piso Tátil",
+          "imagem": "img/produtos/pisos-e-tapetes--piso-tatil.webp"
+        },
+        {
+          "nome": "Piso Tátil Vinílico (Alerta e Direcional)",
+          "imagem": "img/produtos/pisos-e-tapetes--piso-tatil-vinilico-alerta-e-direcional.webp"
+        },
+        {
+          "nome": "Pisos de Borracha",
+          "imagem": "img/produtos/pisos-e-tapetes--pisos-de-borracha.webp"
+        },
+        {
+          "nome": "Pisos de PVC",
+          "imagem": "img/produtos/pisos-e-tapetes--pisos-de-pvc.webp"
+        },
+        {
+          "nome": "Tatames",
+          "imagem": "img/produtos/pisos-e-tapetes--tatames.webp"
+        },
+        {
+          "nome": "Tapete Nomad",
+          "imagem": "img/produtos/pisos-e-tapetes--tapete-nomad.webp"
+        }
+      ]
+    },
+    {
+      "slug": "fitas",
+      "nome": "Fitas",
+      "descricao": "Fitas para embalagem, isolamento, demarcação, antiderrapantes, dupla face e muito mais.",
+      "capa": "img/categorias/fitas.webp",
+      "produtos": [
+        {
+          "nome": "Fita de Embalagem",
+          "imagem": "img/produtos/fitas--fita-de-embalagem.webp"
+        },
+        {
+          "nome": "Fita Transparente",
+          "imagem": "img/produtos/fitas--fita-transparente.webp"
+        },
+        {
+          "nome": "Fita PVC Parda",
+          "imagem": "img/produtos/fitas--fita-pvc-parda.webp"
+        },
+        {
+          "nome": "Fita de Demarcação",
+          "imagem": "img/produtos/fitas--fita-de-demarcacao.webp",
+          "detalhe": "Para demarcação de solo em galpões, estacionamentos e áreas de circulação."
+        },
+        {
+          "nome": "Fita Antiderrapante",
+          "imagem": "img/produtos/fitas--fita-antiderrapante.webp"
+        },
+        {
+          "nome": "Fita Antiderrapante Com Faixa Fluorescente",
+          "imagem": "img/produtos/fitas--fita-antiderrapante-com-faixa-fluorescente.webp"
+        },
+        {
+          "nome": "Fita de Isolamento de Área",
+          "imagem": "img/produtos/fitas--fita-de-isolamento-de-area.webp"
+        },
+        {
+          "nome": "Fita Silver Tape",
+          "imagem": "img/produtos/fitas--fita-silver-tape.webp"
+        },
+        {
+          "nome": "Fita Adesiva Colorida",
+          "imagem": "img/produtos/fitas--fita-adesiva-colorida.webp"
+        },
+        {
+          "nome": "Fita Crepe",
+          "imagem": "img/produtos/fitas--fita-crepe.webp"
+        },
+        {
+          "nome": "Fita Crepe Automotiva",
+          "imagem": "img/produtos/fitas--fita-crepe-automotiva.webp"
+        },
+        {
+          "nome": "Fita Dupla Face",
+          "imagem": "img/produtos/fitas--fita-dupla-face.webp"
+        },
+        {
+          "nome": "Fita Ecopack",
+          "imagem": "img/produtos/fitas--fita-ecopack.webp"
+        },
+        {
+          "nome": "Fita Aluminizada",
+          "imagem": "img/produtos/fitas--fita-aluminizada.webp"
+        },
+        {
+          "nome": "Fita Dupla Face Vhb",
+          "imagem": "img/produtos/fitas--fita-dupla-face-vhb.webp"
+        },
+        {
+          "nome": "Fixa Forte",
+          "imagem": "img/produtos/fitas--fixa-forte.webp"
+        },
+        {
+          "nome": "Fita Esponjosa Adesiva",
+          "imagem": "img/produtos/fitas--fita-esponjosa-adesiva.webp"
+        },
+        {
+          "nome": "Fita isolante",
+          "imagem": "img/produtos/fitas--fita-isolante.webp"
+        }
+      ]
+    },
+    {
+      "slug": "mangueiras",
+      "nome": "Mangueiras",
+      "descricao": "Mangueiras de jardim, cristal, silicone, trançada, para gás e acessórios para compressor.",
+      "capa": "img/categorias/mangueiras.webp",
+      "produtos": [
+        {
+          "nome": "Mangueira Multicombustível / Gás GLP",
+          "imagem": "img/produtos/mangueiras--mangueira-multicombustivel-gas-glp.webp"
+        },
+        {
+          "nome": "Mangueira Cristal",
+          "imagem": "img/produtos/mangueiras--mangueira-cristal.webp"
+        },
+        {
+          "nome": "Mangueira PT300",
+          "imagem": "img/produtos/mangueiras--mangueira-pt300.webp"
+        },
+        {
+          "nome": "Mangueira Silicone",
+          "imagem": "img/produtos/mangueiras--mangueira-silicone.webp"
+        },
+        {
+          "nome": "Mangueira Trançada",
+          "imagem": "img/produtos/mangueiras--mangueira-trancada.webp"
+        },
+        {
+          "nome": "Acessórios para compressor",
+          "imagem": "img/produtos/mangueiras--acessorios-para-compressor.webp"
+        },
+        {
+          "nome": "Mangueira Lava-Auto 1000 PSI",
+          "imagem": "img/produtos/mangueiras--mangueira-lava-auto-1000-psi.webp"
+        },
+        {
+          "nome": "Mangueira de Jardim",
+          "imagem": "img/produtos/mangueiras--mangueira-de-jardim.webp"
+        },
+        {
+          "nome": "Kit Jardim",
+          "imagem": "img/produtos/mangueiras--kit-jardim.webp"
+        },
+        {
+          "nome": "Abraçadeiras",
+          "imagem": "img/produtos/mangueiras--abracadeiras.webp"
+        }
+      ]
+    },
+    {
+      "slug": "rodas-e-rodizios",
+      "nome": "Rodas e Rodízios",
+      "descricao": "Rodas e rodízios de borracha, nylon, PVC e poliuretano para carrinhos, cadeiras, lixeiras e andaimes.",
+      "capa": "img/categorias/rodas-e-rodizios.webp",
+      "produtos": [
+        {
+          "nome": "Roda Direcional de Nylon",
+          "imagem": "img/produtos/rodas-e-rodizios--roda-direcional-de-nylon.webp"
+        },
+        {
+          "nome": "Rodinha Gel Silicone",
+          "imagem": "img/produtos/rodas-e-rodizios--rodinha-gel-silicone.webp"
+        },
+        {
+          "nome": "Rodinha para Cadeira de Escritório",
+          "imagem": "img/produtos/rodas-e-rodizios--rodinha-para-cadeira-de-escritorio.webp"
+        },
+        {
+          "nome": "Roda Plástica para Carrinho de Feira",
+          "imagem": "img/produtos/rodas-e-rodizios--roda-plastica-para-carrinho-de-feira.webp"
+        },
+        {
+          "nome": "Roda de Borracha 5\"",
+          "imagem": "img/produtos/rodas-e-rodizios--roda-de-borracha-5.webp"
+        },
+        {
+          "nome": "Roda de Poliuretano e Ferro Fundido 5 Pol.",
+          "imagem": "img/produtos/rodas-e-rodizios--roda-de-poliuretano-e-ferro-fundido-5-pol.webp"
+        },
+        {
+          "nome": "Roda de Borracha 4\"",
+          "imagem": "img/produtos/rodas-e-rodizios--roda-de-borracha-4.webp"
+        },
+        {
+          "nome": "Roda Pneumática 250x4 / 350x4",
+          "imagem": "img/produtos/rodas-e-rodizios--roda-pneumatica-250x4-350x4.webp"
+        },
+        {
+          "nome": "Roda Alta Resistência de Material Reciclado",
+          "imagem": "img/produtos/rodas-e-rodizios--roda-alta-resistencia-de-material-reciclado.webp"
+        },
+        {
+          "nome": "Roda Maciça 350x4 / 250x4",
+          "imagem": "img/produtos/rodas-e-rodizios--roda-macica-350x4-250x4.webp"
+        },
+        {
+          "nome": "Roda 8” , 9” e 10”",
+          "imagem": "img/produtos/rodas-e-rodizios--roda-8-9-e-10.webp"
+        },
+        {
+          "nome": "Roda Pneumática 325x8 / 350x8 / 400x8",
+          "imagem": "img/produtos/rodas-e-rodizios--roda-pneumatica-325x8-350x8-400x8.webp"
+        },
+        {
+          "nome": "Rodízio – Modelo 1",
+          "imagem": "img/produtos/rodas-e-rodizios--rodizio-modelo-1.webp"
+        },
+        {
+          "nome": "Rodízio – Modelo 2",
+          "imagem": "img/produtos/rodas-e-rodizios--rodizio-modelo-2.webp"
+        },
+        {
+          "nome": "Rodízio 312 Espiga",
+          "imagem": "img/produtos/rodas-e-rodizios--rodizio-312-espiga.webp"
+        },
+        {
+          "nome": "Roda para Carrinho de Feira Grande",
+          "imagem": "img/produtos/rodas-e-rodizios--roda-para-carrinho-de-feira-grande.webp"
+        },
+        {
+          "nome": "Rodízio Pneu Maciço",
+          "imagem": "img/produtos/rodas-e-rodizios--rodizio-pneu-macico.webp"
+        },
+        {
+          "nome": "Rodízio com Trava Pneu Maciço",
+          "imagem": "img/produtos/rodas-e-rodizios--rodizio-com-trava-pneu-macico.webp"
+        },
+        {
+          "nome": "Rolamento Aros",
+          "imagem": "img/produtos/rodas-e-rodizios--rolamento-aros.webp"
+        },
+        {
+          "nome": "Roda para Lixeira com Engate",
+          "imagem": "img/produtos/rodas-e-rodizios--roda-para-lixeira-com-engate.webp"
+        },
+        {
+          "nome": "Roda 514 PVC",
+          "imagem": "img/produtos/rodas-e-rodizios--roda-514-pvc.webp"
+        },
+        {
+          "nome": "Rodízio Poliuretano",
+          "imagem": "img/produtos/rodas-e-rodizios--rodizio-poliuretano.webp"
+        },
+        {
+          "nome": "Rodízio com Rolamento",
+          "imagem": "img/produtos/rodas-e-rodizios--rodizio-com-rolamento.webp"
+        },
+        {
+          "nome": "Roda 82 BR",
+          "imagem": "img/produtos/rodas-e-rodizios--roda-82-br.webp"
+        },
+        {
+          "nome": "Roda Rolamento PVC Duplo",
+          "imagem": "img/produtos/rodas-e-rodizios--roda-rolamento-pvc-duplo.webp"
+        },
+        {
+          "nome": "Rodízio para Andaime",
+          "imagem": "img/produtos/rodas-e-rodizios--rodizio-para-andaime.webp"
+        },
+        {
+          "nome": "Suporte para Roda de Rodízio",
+          "imagem": "img/produtos/rodas-e-rodizios--suporte-para-roda-de-rodizio.webp"
+        },
+        {
+          "nome": "Rodízio com Trava",
+          "imagem": "img/produtos/rodas-e-rodizios--rodizio-com-trava.webp"
+        }
+      ]
+    },
+    {
+      "slug": "material-de-limpeza",
+      "nome": "Material de Limpeza",
+      "descricao": "Vassouras, rodos, mops, pás, escovas, sacos de lixo e produtos de limpeza.",
+      "capa": "img/categorias/material-de-limpeza.webp",
+      "produtos": [
+        {
+          "nome": "Vassoura Rossi",
+          "imagem": "img/produtos/material-de-limpeza--vassoura-rossi.webp"
+        },
+        {
+          "nome": "Vassoura Gari Rossi",
+          "imagem": "img/produtos/material-de-limpeza--vassoura-gari-rossi.webp"
+        },
+        {
+          "nome": "Vassoura de Piaçava (várias chapas)",
+          "imagem": "img/produtos/material-de-limpeza--vassoura-de-piacava-varias-chapas.webp"
+        },
+        {
+          "nome": "Vassoura Pelo Sintético",
+          "imagem": "img/produtos/material-de-limpeza--vassoura-pelo-sintetico.webp"
+        },
+        {
+          "nome": "Vassoura Pelo Natural",
+          "imagem": "img/produtos/material-de-limpeza--vassoura-pelo-natural.webp"
+        },
+        {
+          "nome": "Mop Completo e Refil",
+          "imagem": "img/produtos/material-de-limpeza--mop-completo-e-refil.webp"
+        },
+        {
+          "nome": "Mop",
+          "imagem": "img/produtos/material-de-limpeza--mop.webp"
+        },
+        {
+          "nome": "Esponjas Abrasivas",
+          "imagem": "img/produtos/material-de-limpeza--esponjas-abrasivas.webp"
+        },
+        {
+          "nome": "Rodo Esponja",
+          "imagem": "img/produtos/material-de-limpeza--rodo-esponja.webp"
+        },
+        {
+          "nome": "Refil Rodo Esponja",
+          "imagem": "img/produtos/material-de-limpeza--refil-rodo-esponja.webp"
+        },
+        {
+          "nome": "Rodo Alumínio",
+          "imagem": "img/produtos/material-de-limpeza--rodo-aluminio.webp"
+        },
+        {
+          "nome": "Refil Para Rodo Alumínio",
+          "imagem": "img/produtos/material-de-limpeza--refil-para-rodo-aluminio.webp"
+        },
+        {
+          "nome": "Rodo Madeira Rossi",
+          "imagem": "img/produtos/material-de-limpeza--rodo-madeira-rossi.webp"
+        },
+        {
+          "nome": "Rodo Plástico",
+          "imagem": "img/produtos/material-de-limpeza--rodo-plastico.webp"
+        },
+        {
+          "nome": "Pá Plástica",
+          "imagem": "img/produtos/material-de-limpeza--pa-plastica.webp"
+        },
+        {
+          "nome": "Pá Cabo Longo",
+          "imagem": "img/produtos/material-de-limpeza--pa-cabo-longo.webp"
+        },
+        {
+          "nome": "Pá Galvanizada Cabo Curto",
+          "imagem": "img/produtos/material-de-limpeza--pa-galvanizada-cabo-curto.webp"
+        },
+        {
+          "nome": "Pá Galvanizada Cabo Longo",
+          "imagem": "img/produtos/material-de-limpeza--pa-galvanizada-cabo-longo.webp"
+        },
+        {
+          "nome": "Escovas de Limpeza – Modelo 1",
+          "imagem": "img/produtos/material-de-limpeza--escovas-de-limpeza-modelo-1.webp"
+        },
+        {
+          "nome": "Escovas de Limpeza – Modelo 2",
+          "imagem": "img/produtos/material-de-limpeza--escovas-de-limpeza-modelo-2.webp"
+        },
+        {
+          "nome": "Escovas de Limpeza – Modelo 3",
+          "imagem": "img/produtos/material-de-limpeza--escovas-de-limpeza-modelo-3.webp"
+        },
+        {
+          "nome": "Limpa Piso",
+          "imagem": "img/produtos/material-de-limpeza--limpa-piso.webp"
+        },
+        {
+          "nome": "Desinfetante",
+          "imagem": "img/produtos/material-de-limpeza--desinfetante.webp"
+        },
+        {
+          "nome": "Produtos Químicos de Limpeza",
+          "imagem": "img/produtos/material-de-limpeza--produtos-quimicos-de-limpeza.webp",
+          "detalhe": "Água sanitária, desinfetantes, detergentes, desengordurantes, desengraxantes, ceras e removedores."
+        },
+        {
+          "nome": "Sacos de Lixo 20 a 300 L",
+          "imagem": "img/produtos/material-de-limpeza--sacos-de-lixo-20-a-300-l.webp",
+          "detalhe": "Tamanhos de 20, 40, 60, 100, 200 e 300 litros."
+        }
+      ]
+    },
+    {
+      "slug": "espumas-e-enchimentos",
+      "nome": "Espumas e Enchimentos",
+      "descricao": "Espuma a metro em várias densidades, colchonetes, acrilon, plumante e pérolas de isopor.",
+      "capa": "img/categorias/espumas-e-enchimentos.webp",
+      "produtos": [
+        {
+          "nome": "Espuma Expansiva",
+          "imagem": "img/produtos/espumas-e-enchimentos--espuma-expansiva.webp"
+        },
+        {
+          "nome": "Colchão Casca de Ovo Casal",
+          "imagem": "img/produtos/espumas-e-enchimentos--colchao-casca-de-ovo-casal.webp"
+        },
+        {
+          "nome": "Almofada Casca de Ovo",
+          "imagem": "img/produtos/espumas-e-enchimentos--almofada-casca-de-ovo.webp"
+        },
+        {
+          "nome": "Acrilom",
+          "imagem": "img/produtos/espumas-e-enchimentos--acrilom.webp"
+        },
+        {
+          "nome": "Plumante",
+          "imagem": "img/produtos/espumas-e-enchimentos--plumante.webp"
+        },
+        {
+          "nome": "Espuma a Metro (várias densidades)",
+          "imagem": "img/produtos/espumas-e-enchimentos--espuma-a-metro-varias-densidades.webp"
+        },
+        {
+          "nome": "Pérolas de Isopor",
+          "imagem": "img/produtos/espumas-e-enchimentos--perolas-de-isopor.webp"
+        },
+        {
+          "nome": "Colchonete",
+          "imagem": "img/produtos/espumas-e-enchimentos--colchonete.webp"
+        },
+        {
+          "nome": "Encosto Suave",
+          "imagem": "img/produtos/espumas-e-enchimentos--encosto-suave.webp"
+        },
+        {
+          "nome": "Espumas de Várias Alturas",
+          "imagem": "img/produtos/espumas-e-enchimentos--espumas-de-varias-alturas.webp"
+        }
+      ]
+    },
+    {
+      "slug": "plasticos-e-embalagens",
+      "nome": "Plásticos e Embalagens",
+      "descricao": "Lonas, filme stretch, plástico bolha, papelão ondulado e mantas.",
+      "capa": "img/categorias/plasticos-e-embalagens.webp",
+      "produtos": [
+        {
+          "nome": "Plástico Bolha",
+          "imagem": "img/produtos/plasticos-e-embalagens--plastico-bolha.webp"
+        },
+        {
+          "nome": "Papelão Ondulado",
+          "imagem": "img/produtos/plasticos-e-embalagens--papelao-ondulado.webp"
+        },
+        {
+          "nome": "Manta Etafon",
+          "imagem": "img/produtos/plasticos-e-embalagens--manta-etafon.webp"
+        },
+        {
+          "nome": "Manta Feltro",
+          "imagem": "img/produtos/plasticos-e-embalagens--manta-feltro.webp"
+        },
+        {
+          "nome": "Lona Preta",
+          "imagem": "img/produtos/plasticos-e-embalagens--lona-preta.webp"
+        },
+        {
+          "nome": "Plástico Brilho",
+          "imagem": "img/produtos/plasticos-e-embalagens--plastico-brilho.webp"
+        },
+        {
+          "nome": "Lona com Ilhós",
+          "imagem": "img/produtos/plasticos-e-embalagens--lona-com-ilhos.webp"
+        },
+        {
+          "nome": "Lona Transparente",
+          "imagem": "img/produtos/plasticos-e-embalagens--lona-transparente.webp"
+        },
+        {
+          "nome": "Filme Stretch",
+          "imagem": "img/produtos/plasticos-e-embalagens--filme-stretch.webp"
+        }
+      ]
+    },
+    {
+      "slug": "lixeiras",
+      "nome": "Lixeiras",
+      "descricao": "Lixeiras com pedal, basculantes, tampa flip, contentores e coleta seletiva.",
+      "capa": "img/categorias/lixeiras.webp",
+      "produtos": [
+        {
+          "nome": "Lixeira com Pedal 15, 25, 50 e 100 L",
+          "imagem": "img/produtos/lixeiras--lixeira-com-pedal-15-25-50-e-100-l.webp"
+        },
+        {
+          "nome": "Contentor 120 e 240 L",
+          "imagem": "img/produtos/lixeiras--contentor-120-e-240-l.webp"
+        },
+        {
+          "nome": "Lixeira Tampa Flip 15 e 23 L",
+          "imagem": "img/produtos/lixeiras--lixeira-tampa-flip-15-e-23-l.webp"
+        },
+        {
+          "nome": "Lixeira Basculante 60 L",
+          "imagem": "img/produtos/lixeiras--lixeira-basculante-60-l.webp"
+        },
+        {
+          "nome": "Papeleira e Coleta Seletiva",
+          "imagem": "img/produtos/lixeiras--papeleira-e-coleta-seletiva.webp"
+        }
+      ]
+    },
+    {
+      "slug": "estrados",
+      "nome": "Estrados e Pallets",
+      "descricao": "Estrados plásticos modulares e pallets para armazenagem.",
+      "capa": "img/categorias/estrados.webp",
+      "produtos": [
+        {
+          "nome": "Estrado 50x50 Branco",
+          "imagem": "img/produtos/estrados--estrado-50x50-branco.webp"
+        },
+        {
+          "nome": "Estrado 50x50 Preto",
+          "imagem": "img/produtos/estrados--estrado-50x50-preto.webp"
+        },
+        {
+          "nome": "Estrado 50x25 Branco",
+          "imagem": "img/produtos/estrados--estrado-50x25-branco.webp"
+        },
+        {
+          "nome": "Estrado 50x25 Preto",
+          "imagem": "img/produtos/estrados--estrado-50x25-preto.webp"
+        },
+        {
+          "nome": "Aquakap",
+          "imagem": "img/produtos/estrados--aquakap.webp"
+        },
+        {
+          "nome": "Ecopallet Vazado 1,00 x 1,20",
+          "imagem": "img/produtos/estrados--ecopallet-vazado-1-00-x-1-20.webp"
+        },
+        {
+          "nome": "Pallet 1,00 x 1,20 – Modelo 1",
+          "imagem": "img/produtos/estrados--pallet-1-00-x-1-20-modelo-1.webp"
+        },
+        {
+          "nome": "Pallet 1,00 x 1,20 – Modelo 2",
+          "imagem": "img/produtos/estrados--pallet-1-00-x-1-20-modelo-2.webp"
+        },
+        {
+          "nome": "Pallet Fechado 1,00 x 1,20",
+          "imagem": "img/produtos/estrados--pallet-fechado-1-00-x-1-20.webp"
+        }
+      ]
+    },
+    {
+      "slug": "colas",
+      "nome": "Colas e Vedação",
+      "descricao": "Colas de contato, cascorez, epóxi, instantânea, silicone e espuma expansiva.",
+      "capa": "img/categorias/colas.webp",
+      "produtos": [
+        {
+          "nome": "Cola Epóxi",
+          "imagem": "img/produtos/colas--cola-epoxi.webp"
+        },
+        {
+          "nome": "Cola Cascorez",
+          "imagem": "img/produtos/colas--cola-cascorez.webp"
+        },
+        {
+          "nome": "Cola de Contato",
+          "imagem": "img/produtos/colas--cola-de-contato.webp"
+        },
+        {
+          "nome": "Cola Vinil",
+          "imagem": "img/produtos/colas--cola-vinil.webp"
+        },
+        {
+          "nome": "Cola Instantânea TEK Bond",
+          "imagem": "img/produtos/colas--cola-instantanea-tek-bond.webp"
+        },
+        {
+          "nome": "Cola de Contato Cascola",
+          "imagem": "img/produtos/colas--cola-de-contato-cascola.webp"
+        },
+        {
+          "nome": "Lubrificante",
+          "imagem": "img/produtos/colas--lubrificante.webp"
+        },
+        {
+          "nome": "Silicone Acético e Alta Temperatura",
+          "imagem": "img/produtos/colas--silicone-acetico-e-alta-temperatura.webp"
+        },
+        {
+          "nome": "Espuma Expansiva",
+          "imagem": "img/produtos/colas--espuma-expansiva.webp"
+        }
+      ]
+    },
+    {
+      "slug": "ferramentas",
+      "nome": "Ferramentas",
+      "descricao": "Trenas, martelos, escovas de aço e ferramentas para o dia a dia.",
+      "capa": "img/categorias/ferramentas.webp",
+      "produtos": [
+        {
+          "nome": "Escova de Aço com Cabo",
+          "imagem": "img/produtos/ferramentas--escova-de-aco-com-cabo.webp"
+        },
+        {
+          "nome": "Escova de Aço sem Cabo",
+          "imagem": "img/produtos/ferramentas--escova-de-aco-sem-cabo.webp"
+        },
+        {
+          "nome": "Martelos",
+          "imagem": "img/produtos/ferramentas--martelos.webp"
+        },
+        {
+          "nome": "Trena 20m",
+          "imagem": "img/produtos/ferramentas--trena-20m.webp"
+        },
+        {
+          "nome": "Trena 3m",
+          "imagem": "img/produtos/ferramentas--trena-3m.webp"
+        },
+        {
+          "nome": "Trena 50m",
+          "imagem": "img/produtos/ferramentas--trena-50m.webp"
+        },
+        {
+          "nome": "Trena 5m",
+          "imagem": "img/produtos/ferramentas--trena-5m.webp"
+        }
+      ]
+    }
+  ]
+}
