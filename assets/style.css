@@ -359,6 +359,7 @@ body.no-scroll { overflow: hidden; }
   .cat-body { padding: 10px 12px 12px; }
   .cat-body h3 { font-size: 16px; }
   .card-body { padding: 10px 10px 12px; }
+  .card-det { font-size: 12.5px; display: -webkit-box; -webkit-line-clamp: 3; line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
   .card-title { font-size: 15px; }
   .btn-add { font-size: 13.5px; padding: 7px 6px; }
   .btn-add svg { display: none; }

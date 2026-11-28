@@ -8,81 +8,97 @@
       "produtos": [
         {
           "nome": "Avental PVC",
-          "imagem": "img/produtos/epis--avental-pvc.webp"
+          "imagem": "img/produtos/epis--avental-pvc.webp",
+          "detalhe": "Impermeável, protege a roupa contra água, óleo e produtos químicos leves. Ideal para cozinhas, lavagem e indústria."
         },
         {
           "nome": "Óculos de Proteção",
           "imagem": "img/produtos/epis--oculos-de-protecao.webp",
-          "tags": "oculos seguranca epi"
+          "tags": "oculos seguranca epi",
+          "detalhe": "Protege os olhos contra partículas, poeira e respingos em obras, oficinas e indústrias."
         },
         {
           "nome": "Botina Nobuck",
           "imagem": "img/produtos/epis--botina-nobuck.webp",
-          "tags": "bota de seguranca calcado epi"
+          "tags": "bota de seguranca calcado epi",
+          "detalhe": "Calçado de segurança em nobuck para obras, indústria e logística."
         },
         {
           "nome": "Protetor Facial",
           "imagem": "img/produtos/epis--protetor-facial.webp",
-          "tags": "viseira epi"
+          "tags": "viseira epi",
+          "detalhe": "Viseira que protege todo o rosto contra respingos e partículas em serviços de corte, esmeril e limpeza."
         },
         {
           "nome": "Abafador Fone",
           "imagem": "img/produtos/epis--abafador-fone.webp",
-          "tags": "protetor auricular ouvido epi"
+          "tags": "protetor auricular ouvido epi",
+          "detalhe": "Protetor auricular tipo concha para ambientes com ruído alto, como obras, indústrias e oficinas."
         },
         {
           "nome": "Abafador Plug",
           "imagem": "img/produtos/epis--abafador-plug.webp",
-          "tags": "protetor auricular ouvido epi"
+          "tags": "protetor auricular ouvido epi",
+          "detalhe": "Protetor auricular de inserção, leve e prático para uso contínuo em locais com ruído."
         },
         {
           "nome": "Cintos de Segurança",
           "imagem": "img/produtos/epis--cintos-de-seguranca.webp",
-          "tags": "cinturao talabarte altura epi"
+          "tags": "cinturao talabarte altura epi",
+          "detalhe": "Cinturões para trabalho em altura, em telhados, andaimes e fachadas."
         },
         {
           "nome": "Uniforme",
-          "imagem": "img/produtos/epis--uniforme.webp"
+          "imagem": "img/produtos/epis--uniforme.webp",
+          "detalhe": "Uniformes de trabalho para equipes de obra, indústria, limpeza e manutenção."
         },
         {
           "nome": "Capacete MSA",
           "imagem": "img/produtos/epis--capacete-msa.webp",
-          "tags": "epi protecao cabeca"
+          "tags": "epi protecao cabeca",
+          "detalhe": "Capacete de segurança da marca MSA para proteção da cabeça em obras e indústrias."
         },
         {
           "nome": "Luvas",
           "imagem": "img/produtos/epis--luvas.webp",
-          "tags": "luva nitrilica latex vaqueta epi"
+          "tags": "luva nitrilica latex vaqueta epi",
+          "detalhe": "Luvas de vários tipos para limpeza, obra, manuseio de químicos e trabalho pesado."
         },
         {
           "nome": "Botina Couro",
           "imagem": "img/produtos/epis--botina-couro.webp",
-          "tags": "bota de seguranca calcado epi"
+          "tags": "bota de seguranca calcado epi",
+          "detalhe": "Calçado de segurança em couro, resistente para o dia a dia em obras e indústrias."
         },
         {
           "nome": "Capa de Chuva",
           "imagem": "img/produtos/epis--capa-de-chuva.webp",
-          "tags": "impermeavel epi"
+          "tags": "impermeavel epi",
+          "detalhe": "Proteção contra chuva para trabalho externo, entregas e portarias."
         },
         {
           "nome": "Sapato Ocupacional",
           "imagem": "img/produtos/epis--sapato-ocupacional.webp",
-          "tags": "calcado de seguranca epi"
+          "tags": "calcado de seguranca epi",
+          "detalhe": "Calçado fechado e antiderrapante para cozinhas, hospitais, limpeza e serviços em geral."
         },
         {
           "nome": "Respirador com Um ou Dois Filtros",
           "imagem": "img/produtos/epis--respirador-com-um-ou-dois-filtros.webp",
-          "tags": "mascara respiratoria epi"
+          "tags": "mascara respiratoria epi",
+          "detalhe": "Respirador semifacial com filtros substituíveis para pintura, poeira e vapores químicos."
         },
         {
           "nome": "Máscara com e sem Válvula",
           "imagem": "img/produtos/epis--mascara-com-e-sem-valvula.webp",
-          "tags": "pff2 respirador epi"
+          "tags": "pff2 respirador epi",
+          "detalhe": "Máscaras descartáveis para proteção contra poeira e partículas, com ou sem válvula de exalação."
         },
         {
           "nome": "Botas de Borracha",
           "imagem": "img/produtos/epis--botas-de-borracha.webp",
-          "tags": "galocha bota pvc impermeavel epi"
+          "tags": "galocha bota pvc impermeavel epi",
+          "detalhe": "Botas impermeáveis para limpeza, obras, agricultura, cozinhas e lugares molhados."
         }
       ]
     },
@@ -95,29 +111,35 @@
         {
           "nome": "Cones",
           "imagem": "img/produtos/sinalizacao--cones.webp",
-          "tags": "cone sinalizacao transito"
+          "tags": "cone sinalizacao transito",
+          "detalhe": "Cones para sinalizar e isolar áreas em estacionamentos, garagens, obras e eventos."
         },
         {
           "nome": "Pedestal",
           "imagem": "img/produtos/sinalizacao--pedestal.webp",
-          "tags": "pedestal para corrente organizador de fila"
+          "tags": "pedestal para corrente organizador de fila",
+          "detalhe": "Pedestal para corrente de sinalização, usado para organizar filas e isolar áreas."
         },
         {
           "nome": "Corrente",
           "imagem": "img/produtos/sinalizacao--corrente.webp",
-          "tags": "corrente plastica zebrada"
+          "tags": "corrente plastica zebrada",
+          "detalhe": "Corrente plástica para isolar áreas e organizar circulação, usada com cones e pedestais."
         },
         {
           "nome": "Protetor Para-Choque",
-          "imagem": "img/produtos/sinalizacao--protetor-para-choque.webp"
+          "imagem": "img/produtos/sinalizacao--protetor-para-choque.webp",
+          "detalhe": "Protege paredes e para-choques contra batidas em vagas de garagem."
         },
         {
           "nome": "Placas Fotoluminescentes",
-          "imagem": "img/produtos/sinalizacao--placas-fotoluminescentes.webp"
+          "imagem": "img/produtos/sinalizacao--placas-fotoluminescentes.webp",
+          "detalhe": "Placas que brilham no escuro para rotas de fuga, saídas de emergência e extintores."
         },
         {
           "nome": "Placas de Sinalização",
-          "imagem": "img/produtos/sinalizacao--placas-de-sinalizacao.webp"
+          "imagem": "img/produtos/sinalizacao--placas-de-sinalizacao.webp",
+          "detalhe": "Placas de aviso, proibição e orientação para empresas, condomínios e obras."
         },
         {
           "nome": "Fita de Demarcação",
@@ -126,15 +148,18 @@
         },
         {
           "nome": "Protetor de Coluna",
-          "imagem": "img/produtos/sinalizacao--protetor-de-coluna.webp"
+          "imagem": "img/produtos/sinalizacao--protetor-de-coluna.webp",
+          "detalhe": "Proteção de borracha para colunas de garagem, evita danos nas pilastras e nos carros."
         },
         {
           "nome": "Protetor de Coluna Colorido",
-          "imagem": "img/produtos/sinalizacao--protetor-de-coluna-colorido.webp"
+          "imagem": "img/produtos/sinalizacao--protetor-de-coluna-colorido.webp",
+          "detalhe": "Protetor de coluna em cores de alta visibilidade para garagens e galpões."
         },
         {
           "nome": "Manta de Proteção",
-          "imagem": "img/produtos/sinalizacao--manta-de-protecao.webp"
+          "imagem": "img/produtos/sinalizacao--manta-de-protecao.webp",
+          "detalhe": "Manta para proteger paredes, pisos e superfícies contra impactos e arranhões."
         }
       ]
     },
@@ -146,54 +171,66 @@
       "produtos": [
         {
           "nome": "Cantoneira de Borracha",
-          "imagem": "img/produtos/pisos-e-tapetes--cantoneira-de-borracha.webp"
+          "imagem": "img/produtos/pisos-e-tapetes--cantoneira-de-borracha.webp",
+          "detalhe": "Acabamento antiderrapante para quinas de degraus e escadas."
         },
         {
           "nome": "Cantoneira de PVC Refletiva",
-          "imagem": "img/produtos/pisos-e-tapetes--cantoneira-de-pvc-refletiva.webp"
+          "imagem": "img/produtos/pisos-e-tapetes--cantoneira-de-pvc-refletiva.webp",
+          "detalhe": "Cantoneira para degraus com faixa refletiva, que melhora a visibilidade e a segurança."
         },
         {
           "nome": "Piso de Grão de Arroz",
-          "imagem": "img/produtos/pisos-e-tapetes--piso-de-grao-de-arroz.webp"
+          "imagem": "img/produtos/pisos-e-tapetes--piso-de-grao-de-arroz.webp",
+          "detalhe": "Piso de borracha com textura antiderrapante para rampas, veículos e áreas de circulação."
         },
         {
           "nome": "Estrado de Borracha",
-          "imagem": "img/produtos/pisos-e-tapetes--estrado-de-borracha.webp"
+          "imagem": "img/produtos/pisos-e-tapetes--estrado-de-borracha.webp",
+          "detalhe": "Estrado vazado que escoa a água, para cozinhas industriais, câmaras frias e áreas molhadas."
         },
         {
           "nome": "Piso Moeda",
-          "imagem": "img/produtos/pisos-e-tapetes--piso-moeda.webp"
+          "imagem": "img/produtos/pisos-e-tapetes--piso-moeda.webp",
+          "detalhe": "Piso de borracha antiderrapante com relevo de moedas, para rampas, garagens, academias e comércio."
         },
         {
           "nome": "Piso Ripadão",
-          "imagem": "img/produtos/pisos-e-tapetes--piso-ripadao.webp"
+          "imagem": "img/produtos/pisos-e-tapetes--piso-ripadao.webp",
+          "detalhe": "Piso de borracha com ripas em relevo, antiderrapante, para rampas, ônibus e áreas de tráfego."
         },
         {
           "nome": "Piso Tátil",
           "imagem": "img/produtos/pisos-e-tapetes--piso-tatil.webp",
-          "tags": "piso para deficiente visual acessibilidade"
+          "tags": "piso para deficiente visual acessibilidade",
+          "detalhe": "Piso de alerta e direcional para acessibilidade de pessoas com deficiência visual."
         },
         {
           "nome": "Piso Tátil Vinílico (Alerta e Direcional)",
           "imagem": "img/produtos/pisos-e-tapetes--piso-tatil-vinilico-alerta-e-direcional.webp",
-          "tags": "piso para deficiente visual acessibilidade"
+          "tags": "piso para deficiente visual acessibilidade",
+          "detalhe": "Piso tátil vinílico para aplicar sobre o piso existente, em calçadas, prédios e comércio."
         },
         {
           "nome": "Pisos de Borracha",
-          "imagem": "img/produtos/pisos-e-tapetes--pisos-de-borracha.webp"
+          "imagem": "img/produtos/pisos-e-tapetes--pisos-de-borracha.webp",
+          "detalhe": "Pisos de borracha resistentes e antiderrapantes para academias, garagens e áreas de circulação."
         },
         {
           "nome": "Pisos de PVC",
-          "imagem": "img/produtos/pisos-e-tapetes--pisos-de-pvc.webp"
+          "imagem": "img/produtos/pisos-e-tapetes--pisos-de-pvc.webp",
+          "detalhe": "Pisos de PVC laváveis e duráveis para comércio, indústria e áreas de trabalho."
         },
         {
           "nome": "Tatames",
           "imagem": "img/produtos/pisos-e-tapetes--tatames.webp",
-          "tags": "tatame eva"
+          "tags": "tatame eva",
+          "detalhe": "Tatames de EVA para academias, lutas, brinquedotecas e áreas infantis."
         },
         {
           "nome": "Tapete Nomad",
-          "imagem": "img/produtos/pisos-e-tapetes--tapete-nomad.webp"
+          "imagem": "img/produtos/pisos-e-tapetes--tapete-nomad.webp",
+          "detalhe": "Tapete capacho para entradas de prédios e lojas, retém sujeira e umidade."
         }
       ]
     },
@@ -205,15 +242,18 @@
       "produtos": [
         {
           "nome": "Fita de Embalagem",
-          "imagem": "img/produtos/fitas--fita-de-embalagem.webp"
+          "imagem": "img/produtos/fitas--fita-de-embalagem.webp",
+          "detalhe": "Fita adesiva para fechar caixas e embalagens em mudanças, lojas e expedição."
         },
         {
           "nome": "Fita Transparente",
-          "imagem": "img/produtos/fitas--fita-transparente.webp"
+          "imagem": "img/produtos/fitas--fita-transparente.webp",
+          "detalhe": "Fita adesiva transparente para embalagens e uso geral no escritório e no estoque."
         },
         {
           "nome": "Fita PVC Parda",
-          "imagem": "img/produtos/fitas--fita-pvc-parda.webp"
+          "imagem": "img/produtos/fitas--fita-pvc-parda.webp",
+          "detalhe": "Fita marrom para fechamento de caixas de papelão."
         },
         {
           "nome": "Fita de Demarcação",
@@ -222,60 +262,74 @@
         },
         {
           "nome": "Fita Antiderrapante",
-          "imagem": "img/produtos/fitas--fita-antiderrapante.webp"
+          "imagem": "img/produtos/fitas--fita-antiderrapante.webp",
+          "detalhe": "Fita com superfície áspera que evita escorregões em degraus, rampas e pisos lisos."
         },
         {
           "nome": "Fita Antiderrapante com Faixa Fluorescente",
-          "imagem": "img/produtos/fitas--fita-antiderrapante-com-faixa-fluorescente.webp"
+          "imagem": "img/produtos/fitas--fita-antiderrapante-com-faixa-fluorescente.webp",
+          "detalhe": "Fita antiderrapante com faixa que brilha no escuro, para degraus e rotas de fuga."
         },
         {
           "nome": "Fita de Isolamento de Área",
-          "imagem": "img/produtos/fitas--fita-de-isolamento-de-area.webp"
+          "imagem": "img/produtos/fitas--fita-de-isolamento-de-area.webp",
+          "detalhe": "Fita zebrada para isolar e sinalizar áreas de risco, obras e acidentes."
         },
         {
           "nome": "Fita Silver Tape",
           "imagem": "img/produtos/fitas--fita-silver-tape.webp",
-          "tags": "silvertape fita prata"
+          "tags": "silvertape fita prata",
+          "detalhe": "Fita de alta resistência para reparos, vedações e fixações rápidas."
         },
         {
           "nome": "Fita Adesiva Colorida",
-          "imagem": "img/produtos/fitas--fita-adesiva-colorida.webp"
+          "imagem": "img/produtos/fitas--fita-adesiva-colorida.webp",
+          "detalhe": "Fitas em várias cores para identificação, marcação e organização."
         },
         {
           "nome": "Fita Crepe",
-          "imagem": "img/produtos/fitas--fita-crepe.webp"
+          "imagem": "img/produtos/fitas--fita-crepe.webp",
+          "detalhe": "Fita de papel para pintura, marcação e fixações leves."
         },
         {
           "nome": "Fita Crepe Automotiva",
-          "imagem": "img/produtos/fitas--fita-crepe-automotiva.webp"
+          "imagem": "img/produtos/fitas--fita-crepe-automotiva.webp",
+          "detalhe": "Fita crepe para pintura automotiva, que sai sem deixar resíduos."
         },
         {
           "nome": "Fita Dupla Face",
-          "imagem": "img/produtos/fitas--fita-dupla-face.webp"
+          "imagem": "img/produtos/fitas--fita-dupla-face.webp",
+          "detalhe": "Fita adesiva dos dois lados para fixar objetos, quadros e acabamentos."
         },
         {
           "nome": "Fita Ecopack",
-          "imagem": "img/produtos/fitas--fita-ecopack.webp"
+          "imagem": "img/produtos/fitas--fita-ecopack.webp",
+          "detalhe": "Fita para fechamento de caixas e embalagens em expedição e estoque."
         },
         {
           "nome": "Fita Aluminizada",
-          "imagem": "img/produtos/fitas--fita-aluminizada.webp"
+          "imagem": "img/produtos/fitas--fita-aluminizada.webp",
+          "detalhe": "Fita de alumínio para vedação de dutos, isolamento térmico e reparos."
         },
         {
           "nome": "Fita Dupla Face VHB",
-          "imagem": "img/produtos/fitas--fita-dupla-face-vhb.webp"
+          "imagem": "img/produtos/fitas--fita-dupla-face-vhb.webp",
+          "detalhe": "Fita dupla face de alta fixação para fixar placas, espelhos e acabamentos sem furar."
         },
         {
           "nome": "Fixa Forte",
-          "imagem": "img/produtos/fitas--fixa-forte.webp"
+          "imagem": "img/produtos/fitas--fixa-forte.webp",
+          "detalhe": "Fita de montagem dupla face de alta aderência para fixar objetos sem furar a parede."
         },
         {
           "nome": "Fita Esponjosa Adesiva",
-          "imagem": "img/produtos/fitas--fita-esponjosa-adesiva.webp"
+          "imagem": "img/produtos/fitas--fita-esponjosa-adesiva.webp",
+          "detalhe": "Fita de espuma adesiva para vedar portas e janelas e amortecer impactos."
         },
         {
           "nome": "Fita Isolante",
-          "imagem": "img/produtos/fitas--fita-isolante.webp"
+          "imagem": "img/produtos/fitas--fita-isolante.webp",
+          "detalhe": "Fita para isolamento e emenda de fios em instalações elétricas."
         }
       ]
     },
@@ -288,43 +342,53 @@
         {
           "nome": "Mangueira Multicombustível / Gás GLP",
           "imagem": "img/produtos/mangueiras--mangueira-multicombustivel-gas-glp.webp",
-          "tags": "mangueira de gas fogao"
+          "tags": "mangueira de gas fogao",
+          "detalhe": "Mangueira para ligação de gás de cozinha (GLP) e combustíveis."
         },
         {
           "nome": "Mangueira Cristal",
-          "imagem": "img/produtos/mangueiras--mangueira-cristal.webp"
+          "imagem": "img/produtos/mangueiras--mangueira-cristal.webp",
+          "detalhe": "Mangueira transparente e flexível para água, nível e passagem de líquidos."
         },
         {
           "nome": "Mangueira PT300",
-          "imagem": "img/produtos/mangueiras--mangueira-pt300.webp"
+          "imagem": "img/produtos/mangueiras--mangueira-pt300.webp",
+          "detalhe": "Mangueira reforçada para jardim, lavagem e uso geral."
         },
         {
           "nome": "Mangueira de Silicone",
-          "imagem": "img/produtos/mangueiras--mangueira-silicone.webp"
+          "imagem": "img/produtos/mangueiras--mangueira-silicone.webp",
+          "detalhe": "Mangueira resistente a altas temperaturas, para uso industrial, laboratório e alimentos."
         },
         {
           "nome": "Mangueira Trançada",
-          "imagem": "img/produtos/mangueiras--mangueira-trancada.webp"
+          "imagem": "img/produtos/mangueiras--mangueira-trancada.webp",
+          "detalhe": "Mangueira com reforço trançado, mais resistente à pressão, para água e ar."
         },
         {
           "nome": "Acessórios para Compressor",
-          "imagem": "img/produtos/mangueiras--acessorios-para-compressor.webp"
+          "imagem": "img/produtos/mangueiras--acessorios-para-compressor.webp",
+          "detalhe": "Engates, conexões e acessórios para mangueiras de ar comprimido."
         },
         {
           "nome": "Mangueira Lava-Auto 1000 PSI",
-          "imagem": "img/produtos/mangueiras--mangueira-lava-auto-1000-psi.webp"
+          "imagem": "img/produtos/mangueiras--mangueira-lava-auto-1000-psi.webp",
+          "detalhe": "Mangueira de alta pressão para lava-jatos e lavadoras."
         },
         {
           "nome": "Mangueira de Jardim",
-          "imagem": "img/produtos/mangueiras--mangueira-de-jardim.webp"
+          "imagem": "img/produtos/mangueiras--mangueira-de-jardim.webp",
+          "detalhe": "Mangueira flexível para regar o jardim e lavar quintais e calçadas."
         },
         {
           "nome": "Kit Jardim",
-          "imagem": "img/produtos/mangueiras--kit-jardim.webp"
+          "imagem": "img/produtos/mangueiras--kit-jardim.webp",
+          "detalhe": "Kit com mangueira e acessórios para rega e lavagem."
         },
         {
           "nome": "Abraçadeiras",
-          "imagem": "img/produtos/mangueiras--abracadeiras.webp"
+          "imagem": "img/produtos/mangueiras--abracadeiras.webp",
+          "detalhe": "Abraçadeiras metálicas para prender e vedar mangueiras e tubos."
         }
       ]
     },
@@ -336,116 +400,144 @@
       "produtos": [
         {
           "nome": "Roda Direcional de Nylon",
-          "imagem": "img/produtos/rodas-e-rodizios--roda-direcional-de-nylon.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--roda-direcional-de-nylon.webp",
+          "detalhe": "Roda de nylon resistente para carrinhos, equipamentos e móveis."
         },
         {
           "nome": "Rodinha de Gel de Silicone",
-          "imagem": "img/produtos/rodas-e-rodizios--rodinha-gel-silicone.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--rodinha-gel-silicone.webp",
+          "detalhe": "Rodinha macia e silenciosa que não risca o piso, para cadeiras e móveis."
         },
         {
           "nome": "Rodinha para Cadeira de Escritório",
-          "imagem": "img/produtos/rodas-e-rodizios--rodinha-para-cadeira-de-escritorio.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--rodinha-para-cadeira-de-escritorio.webp",
+          "detalhe": "Rodinha de reposição para cadeiras de escritório."
         },
         {
           "nome": "Roda Plástica para Carrinho de Feira",
-          "imagem": "img/produtos/rodas-e-rodizios--roda-plastica-para-carrinho-de-feira.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--roda-plastica-para-carrinho-de-feira.webp",
+          "detalhe": "Roda de reposição para carrinhos de feira e de compras."
         },
         {
           "nome": "Roda de Borracha 5\"",
-          "imagem": "img/produtos/rodas-e-rodizios--roda-de-borracha-5.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--roda-de-borracha-5.webp",
+          "detalhe": "Roda de borracha de 5 polegadas para carrinhos e equipamentos."
         },
         {
           "nome": "Roda de Poliuretano e Ferro Fundido 5 Pol.",
-          "imagem": "img/produtos/rodas-e-rodizios--roda-de-poliuretano-e-ferro-fundido-5-pol.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--roda-de-poliuretano-e-ferro-fundido-5-pol.webp",
+          "detalhe": "Roda de 5 polegadas com núcleo de ferro fundido, para cargas pesadas."
         },
         {
           "nome": "Roda de Borracha 4\"",
-          "imagem": "img/produtos/rodas-e-rodizios--roda-de-borracha-4.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--roda-de-borracha-4.webp",
+          "detalhe": "Roda de borracha de 4 polegadas para carrinhos e equipamentos."
         },
         {
           "nome": "Roda Pneumática 250x4 / 350x4",
-          "imagem": "img/produtos/rodas-e-rodizios--roda-pneumatica-250x4-350x4.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--roda-pneumatica-250x4-350x4.webp",
+          "detalhe": "Roda com pneu de ar para carrinhos de carga e de mão."
         },
         {
           "nome": "Roda Alta Resistência de Material Reciclado",
-          "imagem": "img/produtos/rodas-e-rodizios--roda-alta-resistencia-de-material-reciclado.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--roda-alta-resistencia-de-material-reciclado.webp",
+          "detalhe": "Roda reforçada para cargas pesadas, feita de material reciclado."
         },
         {
           "nome": "Roda Maciça 350x4 / 250x4",
-          "imagem": "img/produtos/rodas-e-rodizios--roda-macica-350x4-250x4.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--roda-macica-350x4-250x4.webp",
+          "detalhe": "Roda com pneu maciço que não fura, para carrinhos de carga."
         },
         {
           "nome": "Roda 8”, 9” e 10”",
-          "imagem": "img/produtos/rodas-e-rodizios--roda-8-9-e-10.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--roda-8-9-e-10.webp",
+          "detalhe": "Rodas de 8, 9 e 10 polegadas para carrinhos e equipamentos."
         },
         {
           "nome": "Roda Pneumática 325x8 / 350x8 / 400x8",
-          "imagem": "img/produtos/rodas-e-rodizios--roda-pneumatica-325x8-350x8-400x8.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--roda-pneumatica-325x8-350x8-400x8.webp",
+          "detalhe": "Roda com pneu de ar para carrinhos de mão e de carga."
         },
         {
           "nome": "Rodízio – Modelo 1",
-          "imagem": "img/produtos/rodas-e-rodizios--rodizio-modelo-1.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--rodizio-modelo-1.webp",
+          "detalhe": "Rodízio para carrinhos, móveis e equipamentos. Consulte medida e capacidade pelo WhatsApp."
         },
         {
           "nome": "Rodízio – Modelo 2",
-          "imagem": "img/produtos/rodas-e-rodizios--rodizio-modelo-2.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--rodizio-modelo-2.webp",
+          "detalhe": "Rodízio para carrinhos, móveis e equipamentos. Consulte medida e capacidade pelo WhatsApp."
         },
         {
           "nome": "Rodízio 312 Espiga",
-          "imagem": "img/produtos/rodas-e-rodizios--rodizio-312-espiga.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--rodizio-312-espiga.webp",
+          "detalhe": "Rodízio com fixação por espiga (pino), para móveis e equipamentos."
         },
         {
           "nome": "Roda para Carrinho de Feira Grande",
-          "imagem": "img/produtos/rodas-e-rodizios--roda-para-carrinho-de-feira-grande.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--roda-para-carrinho-de-feira-grande.webp",
+          "detalhe": "Roda de reposição para carrinhos de feira de tamanho grande."
         },
         {
           "nome": "Rodízio Pneu Maciço",
-          "imagem": "img/produtos/rodas-e-rodizios--rodizio-pneu-macico.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--rodizio-pneu-macico.webp",
+          "detalhe": "Rodízio com pneu maciço que não fura, para carrinhos e plataformas."
         },
         {
           "nome": "Rodízio com Trava Pneu Maciço",
-          "imagem": "img/produtos/rodas-e-rodizios--rodizio-com-trava-pneu-macico.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--rodizio-com-trava-pneu-macico.webp",
+          "detalhe": "Rodízio com trava e pneu maciço, que fixa o carrinho ou equipamento no lugar."
         },
         {
           "nome": "Rolamento Aros",
-          "imagem": "img/produtos/rodas-e-rodizios--rolamento-aros.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--rolamento-aros.webp",
+          "detalhe": "Rolamentos para reposição em rodas e rodízios."
         },
         {
           "nome": "Roda para Lixeira com Engate",
-          "imagem": "img/produtos/rodas-e-rodizios--roda-para-lixeira-com-engate.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--roda-para-lixeira-com-engate.webp",
+          "detalhe": "Roda de reposição para contentores e lixeiras com rodas."
         },
         {
           "nome": "Roda 514 PVC",
-          "imagem": "img/produtos/rodas-e-rodizios--roda-514-pvc.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--roda-514-pvc.webp",
+          "detalhe": "Roda de PVC para carrinhos e equipamentos leves."
         },
         {
           "nome": "Rodízio Poliuretano",
-          "imagem": "img/produtos/rodas-e-rodizios--rodizio-poliuretano.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--rodizio-poliuretano.webp",
+          "detalhe": "Rodízio de poliuretano, silencioso e que não marca o piso."
         },
         {
           "nome": "Rodízio com Rolamento",
-          "imagem": "img/produtos/rodas-e-rodizios--rodizio-com-rolamento.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--rodizio-com-rolamento.webp",
+          "detalhe": "Rodízio com rolamento, de giro suave para cargas maiores."
         },
         {
           "nome": "Roda 82 BR",
-          "imagem": "img/produtos/rodas-e-rodizios--roda-82-br.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--roda-82-br.webp",
+          "detalhe": "Roda de reposição para carrinhos e equipamentos."
         },
         {
           "nome": "Roda Rolamento PVC Duplo",
-          "imagem": "img/produtos/rodas-e-rodizios--roda-rolamento-pvc-duplo.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--roda-rolamento-pvc-duplo.webp",
+          "detalhe": "Roda dupla de PVC com rolamento, para móveis e equipamentos."
         },
         {
           "nome": "Rodízio para Andaime",
           "imagem": "img/produtos/rodas-e-rodizios--rodizio-para-andaime.webp",
-          "tags": "roda andaime"
+          "tags": "roda andaime",
+          "detalhe": "Rodízio reforçado com trava para movimentar andaimes com segurança."
         },
         {
           "nome": "Suporte para Roda de Rodízio",
-          "imagem": "img/produtos/rodas-e-rodizios--suporte-para-roda-de-rodizio.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--suporte-para-roda-de-rodizio.webp",
+          "detalhe": "Suporte (garfo) para montar ou trocar a roda do rodízio."
         },
         {
           "nome": "Rodízio com Trava",
-          "imagem": "img/produtos/rodas-e-rodizios--rodizio-com-trava.webp"
+          "imagem": "img/produtos/rodas-e-rodizios--rodizio-com-trava.webp",
+          "detalhe": "Rodízio com freio que mantém o carrinho ou móvel parado."
         }
       ]
     },
@@ -457,98 +549,121 @@
       "produtos": [
         {
           "nome": "Vassoura Rossi",
-          "imagem": "img/produtos/material-de-limpeza--vassoura-rossi.webp"
+          "imagem": "img/produtos/material-de-limpeza--vassoura-rossi.webp",
+          "detalhe": "Vassoura doméstica Rossi para varrer pisos internos."
         },
         {
           "nome": "Vassoura Gari Rossi",
-          "imagem": "img/produtos/material-de-limpeza--vassoura-gari-rossi.webp"
+          "imagem": "img/produtos/material-de-limpeza--vassoura-gari-rossi.webp",
+          "detalhe": "Vassoura larga e resistente da Rossi para áreas externas, calçadas e garagens."
         },
         {
           "nome": "Vassoura de Piaçava (várias chapas)",
           "imagem": "img/produtos/material-de-limpeza--vassoura-de-piacava-varias-chapas.webp",
-          "tags": "piacava"
+          "tags": "piacava",
+          "detalhe": "Vassoura de piaçava para áreas externas e limpeza pesada, em vários tamanhos."
         },
         {
           "nome": "Vassoura Pelo Sintético",
-          "imagem": "img/produtos/material-de-limpeza--vassoura-pelo-sintetico.webp"
+          "imagem": "img/produtos/material-de-limpeza--vassoura-pelo-sintetico.webp",
+          "detalhe": "Vassoura de pelo sintético, durável e fácil de lavar."
         },
         {
           "nome": "Vassoura Pelo Natural",
-          "imagem": "img/produtos/material-de-limpeza--vassoura-pelo-natural.webp"
+          "imagem": "img/produtos/material-de-limpeza--vassoura-pelo-natural.webp",
+          "detalhe": "Vassoura de pelo natural macio para pisos lisos e poeira fina."
         },
         {
           "nome": "Mop Completo e Refil",
           "imagem": "img/produtos/material-de-limpeza--mop-completo-e-refil.webp",
-          "tags": "esfregao"
+          "tags": "esfregao",
+          "detalhe": "Mop para limpeza de pisos, com refil de reposição."
         },
         {
           "nome": "Mop",
           "imagem": "img/produtos/material-de-limpeza--mop.webp",
-          "tags": "esfregao"
+          "tags": "esfregao",
+          "detalhe": "Mop para limpeza prática de pisos em casas, condomínios e empresas."
         },
         {
           "nome": "Esponjas Abrasivas",
-          "imagem": "img/produtos/material-de-limpeza--esponjas-abrasivas.webp"
+          "imagem": "img/produtos/material-de-limpeza--esponjas-abrasivas.webp",
+          "detalhe": "Esponjas para limpeza pesada de panelas, pisos e superfícies."
         },
         {
           "nome": "Rodo Esponja",
-          "imagem": "img/produtos/material-de-limpeza--rodo-esponja.webp"
+          "imagem": "img/produtos/material-de-limpeza--rodo-esponja.webp",
+          "detalhe": "Rodo com esponja para lavar e secar pisos."
         },
         {
           "nome": "Refil Rodo Esponja",
-          "imagem": "img/produtos/material-de-limpeza--refil-rodo-esponja.webp"
+          "imagem": "img/produtos/material-de-limpeza--refil-rodo-esponja.webp",
+          "detalhe": "Esponja de reposição para rodo esponja."
         },
         {
           "nome": "Rodo de Alumínio",
-          "imagem": "img/produtos/material-de-limpeza--rodo-aluminio.webp"
+          "imagem": "img/produtos/material-de-limpeza--rodo-aluminio.webp",
+          "detalhe": "Rodo com estrutura de alumínio, leve e resistente, para puxar água em grandes áreas."
         },
         {
           "nome": "Refil para Rodo de Alumínio",
-          "imagem": "img/produtos/material-de-limpeza--refil-para-rodo-aluminio.webp"
+          "imagem": "img/produtos/material-de-limpeza--refil-para-rodo-aluminio.webp",
+          "detalhe": "Borracha de reposição para rodo de alumínio."
         },
         {
           "nome": "Rodo Madeira Rossi",
-          "imagem": "img/produtos/material-de-limpeza--rodo-madeira-rossi.webp"
+          "imagem": "img/produtos/material-de-limpeza--rodo-madeira-rossi.webp",
+          "detalhe": "Rodo de madeira Rossi para uso doméstico e profissional."
         },
         {
           "nome": "Rodo Plástico",
-          "imagem": "img/produtos/material-de-limpeza--rodo-plastico.webp"
+          "imagem": "img/produtos/material-de-limpeza--rodo-plastico.webp",
+          "detalhe": "Rodo plástico leve para secar e limpar pisos."
         },
         {
           "nome": "Pá Plástica",
-          "imagem": "img/produtos/material-de-limpeza--pa-plastica.webp"
+          "imagem": "img/produtos/material-de-limpeza--pa-plastica.webp",
+          "detalhe": "Pá de lixo plástica para uso doméstico."
         },
         {
           "nome": "Pá Cabo Longo",
-          "imagem": "img/produtos/material-de-limpeza--pa-cabo-longo.webp"
+          "imagem": "img/produtos/material-de-limpeza--pa-cabo-longo.webp",
+          "detalhe": "Pá de lixo com cabo longo, que dispensa abaixar para recolher a sujeira."
         },
         {
           "nome": "Pá Galvanizada Cabo Curto",
-          "imagem": "img/produtos/material-de-limpeza--pa-galvanizada-cabo-curto.webp"
+          "imagem": "img/produtos/material-de-limpeza--pa-galvanizada-cabo-curto.webp",
+          "detalhe": "Pá de metal galvanizado, resistente, para limpeza pesada."
         },
         {
           "nome": "Pá Galvanizada Cabo Longo",
-          "imagem": "img/produtos/material-de-limpeza--pa-galvanizada-cabo-longo.webp"
+          "imagem": "img/produtos/material-de-limpeza--pa-galvanizada-cabo-longo.webp",
+          "detalhe": "Pá de metal galvanizado com cabo longo para áreas externas e condomínios."
         },
         {
           "nome": "Escovas de Limpeza – Modelo 1",
-          "imagem": "img/produtos/material-de-limpeza--escovas-de-limpeza-modelo-1.webp"
+          "imagem": "img/produtos/material-de-limpeza--escovas-de-limpeza-modelo-1.webp",
+          "detalhe": "Escova para lavar pisos, paredes e superfícies. Consulte o modelo pelo WhatsApp."
         },
         {
           "nome": "Escovas de Limpeza – Modelo 2",
-          "imagem": "img/produtos/material-de-limpeza--escovas-de-limpeza-modelo-2.webp"
+          "imagem": "img/produtos/material-de-limpeza--escovas-de-limpeza-modelo-2.webp",
+          "detalhe": "Escova para lavar pisos, paredes e superfícies. Consulte o modelo pelo WhatsApp."
         },
         {
           "nome": "Escovas de Limpeza – Modelo 3",
-          "imagem": "img/produtos/material-de-limpeza--escovas-de-limpeza-modelo-3.webp"
+          "imagem": "img/produtos/material-de-limpeza--escovas-de-limpeza-modelo-3.webp",
+          "detalhe": "Escova para lavar pisos, paredes e superfícies. Consulte o modelo pelo WhatsApp."
         },
         {
           "nome": "Limpa Piso",
-          "imagem": "img/produtos/material-de-limpeza--limpa-piso.webp"
+          "imagem": "img/produtos/material-de-limpeza--limpa-piso.webp",
+          "detalhe": "Produto para limpeza diária de pisos."
         },
         {
           "nome": "Desinfetante",
-          "imagem": "img/produtos/material-de-limpeza--desinfetante.webp"
+          "imagem": "img/produtos/material-de-limpeza--desinfetante.webp",
+          "detalhe": "Desinfetante para limpeza e perfume de pisos, banheiros e áreas comuns."
         },
         {
           "nome": "Produtos Químicos de Limpeza",
@@ -570,44 +685,54 @@
       "produtos": [
         {
           "nome": "Espuma Expansiva",
-          "imagem": "img/produtos/espumas-e-enchimentos--espuma-expansiva.webp"
+          "imagem": "img/produtos/espumas-e-enchimentos--espuma-expansiva.webp",
+          "detalhe": "Espuma de poliuretano para vedar frestas, fixar batentes e preencher vãos."
         },
         {
           "nome": "Colchão Casca de Ovo Casal",
-          "imagem": "img/produtos/espumas-e-enchimentos--colchao-casca-de-ovo-casal.webp"
+          "imagem": "img/produtos/espumas-e-enchimentos--colchao-casca-de-ovo-casal.webp",
+          "detalhe": "Colchão casca de ovo tamanho casal, que dá mais conforto ao colchão comum."
         },
         {
           "nome": "Almofada Casca de Ovo",
-          "imagem": "img/produtos/espumas-e-enchimentos--almofada-casca-de-ovo.webp"
+          "imagem": "img/produtos/espumas-e-enchimentos--almofada-casca-de-ovo.webp",
+          "detalhe": "Almofada casca de ovo para conforto em cadeiras e assentos."
         },
         {
           "nome": "Acrilon",
-          "imagem": "img/produtos/espumas-e-enchimentos--acrilom.webp"
+          "imagem": "img/produtos/espumas-e-enchimentos--acrilom.webp",
+          "detalhe": "Fibra para enchimento de almofadas, bichos de pelúcia e artesanato."
         },
         {
           "nome": "Plumante",
-          "imagem": "img/produtos/espumas-e-enchimentos--plumante.webp"
+          "imagem": "img/produtos/espumas-e-enchimentos--plumante.webp",
+          "detalhe": "Enchimento macio e fofo para almofadas e travesseiros."
         },
         {
           "nome": "Espuma a Metro (várias densidades)",
-          "imagem": "img/produtos/espumas-e-enchimentos--espuma-a-metro-varias-densidades.webp"
+          "imagem": "img/produtos/espumas-e-enchimentos--espuma-a-metro-varias-densidades.webp",
+          "detalhe": "Espuma vendida por metro, em várias densidades, para estofados, assentos e colchões."
         },
         {
           "nome": "Pérolas de Isopor",
           "imagem": "img/produtos/espumas-e-enchimentos--perolas-de-isopor.webp",
-          "tags": "bolinha de isopor enchimento puff"
+          "tags": "bolinha de isopor enchimento puff",
+          "detalhe": "Bolinhas de isopor para enchimento de pufes e almofadas."
         },
         {
           "nome": "Colchonete",
-          "imagem": "img/produtos/espumas-e-enchimentos--colchonete.webp"
+          "imagem": "img/produtos/espumas-e-enchimentos--colchonete.webp",
+          "detalhe": "Colchonete para ginástica, acampamento e visitas."
         },
         {
           "nome": "Encosto Suave",
-          "imagem": "img/produtos/espumas-e-enchimentos--encosto-suave.webp"
+          "imagem": "img/produtos/espumas-e-enchimentos--encosto-suave.webp",
+          "detalhe": "Encosto de espuma para mais conforto na cadeira ou no sofá."
         },
         {
           "nome": "Espumas de Várias Alturas",
-          "imagem": "img/produtos/espumas-e-enchimentos--espumas-de-varias-alturas.webp"
+          "imagem": "img/produtos/espumas-e-enchimentos--espumas-de-varias-alturas.webp",
+          "detalhe": "Espumas cortadas em várias espessuras para estofados, embalagens e artesanato."
         }
       ]
     },
@@ -620,40 +745,49 @@
         {
           "nome": "Plástico Bolha",
           "imagem": "img/produtos/plasticos-e-embalagens--plastico-bolha.webp",
-          "tags": "plastico bolha embalagem"
+          "tags": "plastico bolha embalagem",
+          "detalhe": "Protege objetos frágeis em mudanças, envios e armazenagem."
         },
         {
           "nome": "Papelão Ondulado",
-          "imagem": "img/produtos/plasticos-e-embalagens--papelao-ondulado.webp"
+          "imagem": "img/produtos/plasticos-e-embalagens--papelao-ondulado.webp",
+          "detalhe": "Papelão em rolo para proteger móveis, pisos e embalagens."
         },
         {
           "nome": "Manta Etafon",
-          "imagem": "img/produtos/plasticos-e-embalagens--manta-etafon.webp"
+          "imagem": "img/produtos/plasticos-e-embalagens--manta-etafon.webp",
+          "detalhe": "Manta de espuma para proteger pisos, móveis e objetos em mudanças e obras."
         },
         {
           "nome": "Manta Feltro",
-          "imagem": "img/produtos/plasticos-e-embalagens--manta-feltro.webp"
+          "imagem": "img/produtos/plasticos-e-embalagens--manta-feltro.webp",
+          "detalhe": "Manta de feltro para proteção de pisos e superfícies e para acabamento."
         },
         {
           "nome": "Lona Preta",
-          "imagem": "img/produtos/plasticos-e-embalagens--lona-preta.webp"
+          "imagem": "img/produtos/plasticos-e-embalagens--lona-preta.webp",
+          "detalhe": "Lona plástica preta para cobrir materiais e obras e forrar áreas."
         },
         {
           "nome": "Plástico Brilho",
-          "imagem": "img/produtos/plasticos-e-embalagens--plastico-brilho.webp"
+          "imagem": "img/produtos/plasticos-e-embalagens--plastico-brilho.webp",
+          "detalhe": "Plástico transparente para cobrir e proteger móveis, pisos e materiais."
         },
         {
           "nome": "Lona com Ilhós",
-          "imagem": "img/produtos/plasticos-e-embalagens--lona-com-ilhos.webp"
+          "imagem": "img/produtos/plasticos-e-embalagens--lona-com-ilhos.webp",
+          "detalhe": "Lona resistente com ilhós para amarrar, cobrir cargas, toldos e coberturas."
         },
         {
           "nome": "Lona Transparente",
-          "imagem": "img/produtos/plasticos-e-embalagens--lona-transparente.webp"
+          "imagem": "img/produtos/plasticos-e-embalagens--lona-transparente.webp",
+          "detalhe": "Lona transparente para coberturas, proteção e fechamentos."
         },
         {
           "nome": "Filme Stretch",
           "imagem": "img/produtos/plasticos-e-embalagens--filme-stretch.webp",
-          "tags": "strech filme pvc embalagem"
+          "tags": "strech filme pvc embalagem",
+          "detalhe": "Filme plástico para envolver e proteger cargas, pallets e móveis."
         }
       ]
     },
@@ -665,24 +799,29 @@
       "produtos": [
         {
           "nome": "Lixeira com Pedal 15, 25, 50 e 100 L",
-          "imagem": "img/produtos/lixeiras--lixeira-com-pedal-15-25-50-e-100-l.webp"
+          "imagem": "img/produtos/lixeiras--lixeira-com-pedal-15-25-50-e-100-l.webp",
+          "detalhe": "Lixeira com tampa acionada por pedal, para cozinhas, banheiros e empresas."
         },
         {
           "nome": "Contentor 120 e 240 L",
           "imagem": "img/produtos/lixeiras--contentor-120-e-240-l.webp",
-          "tags": "lixeira grande container condominio"
+          "tags": "lixeira grande container condominio",
+          "detalhe": "Contentor com rodas e tampa para condomínios, empresas e coleta de lixo."
         },
         {
           "nome": "Lixeira Tampa Flip 15 e 23 L",
-          "imagem": "img/produtos/lixeiras--lixeira-tampa-flip-15-e-23-l.webp"
+          "imagem": "img/produtos/lixeiras--lixeira-tampa-flip-15-e-23-l.webp",
+          "detalhe": "Lixeira com tampa basculante, prática para escritórios e áreas comuns."
         },
         {
           "nome": "Lixeira Basculante 60 L",
-          "imagem": "img/produtos/lixeiras--lixeira-basculante-60-l.webp"
+          "imagem": "img/produtos/lixeiras--lixeira-basculante-60-l.webp",
+          "detalhe": "Lixeira de 60 litros com tampa basculante, para áreas de grande circulação."
         },
         {
           "nome": "Papeleira e Coleta Seletiva",
-          "imagem": "img/produtos/lixeiras--papeleira-e-coleta-seletiva.webp"
+          "imagem": "img/produtos/lixeiras--papeleira-e-coleta-seletiva.webp",
+          "detalhe": "Lixeiras coloridas para coleta seletiva e papeleiras para áreas externas."
         }
       ]
     },
@@ -694,39 +833,48 @@
       "produtos": [
         {
           "nome": "Estrado 50x50 Branco",
-          "imagem": "img/produtos/estrados--estrado-50x50-branco.webp"
+          "imagem": "img/produtos/estrados--estrado-50x50-branco.webp",
+          "detalhe": "Estrado plástico modular de 50x50 cm que isola mercadorias do chão, para estoques e câmaras frias."
         },
         {
           "nome": "Estrado 50x50 Preto",
-          "imagem": "img/produtos/estrados--estrado-50x50-preto.webp"
+          "imagem": "img/produtos/estrados--estrado-50x50-preto.webp",
+          "detalhe": "Estrado plástico modular de 50x50 cm que isola mercadorias do chão, para estoques e depósitos."
         },
         {
           "nome": "Estrado 50x25 Branco",
-          "imagem": "img/produtos/estrados--estrado-50x25-branco.webp"
+          "imagem": "img/produtos/estrados--estrado-50x25-branco.webp",
+          "detalhe": "Estrado plástico modular de 50x25 cm para estoques, câmaras frias e depósitos."
         },
         {
           "nome": "Estrado 50x25 Preto",
-          "imagem": "img/produtos/estrados--estrado-50x25-preto.webp"
+          "imagem": "img/produtos/estrados--estrado-50x25-preto.webp",
+          "detalhe": "Estrado plástico modular de 50x25 cm para estoques e depósitos."
         },
         {
           "nome": "Aquakap",
-          "imagem": "img/produtos/estrados--aquakap.webp"
+          "imagem": "img/produtos/estrados--aquakap.webp",
+          "detalhe": "Estrado plástico modular para armazenagem."
         },
         {
           "nome": "Ecopallet Vazado 1,00 x 1,20",
-          "imagem": "img/produtos/estrados--ecopallet-vazado-1-00-x-1-20.webp"
+          "imagem": "img/produtos/estrados--ecopallet-vazado-1-00-x-1-20.webp",
+          "detalhe": "Pallet plástico vazado de 1,00 x 1,20 m, leve e lavável."
         },
         {
           "nome": "Pallet 1,00 x 1,20 – Modelo 1",
-          "imagem": "img/produtos/estrados--pallet-1-00-x-1-20-modelo-1.webp"
+          "imagem": "img/produtos/estrados--pallet-1-00-x-1-20-modelo-1.webp",
+          "detalhe": "Pallet plástico de 1,00 x 1,20 m para armazenagem e movimentação de cargas."
         },
         {
           "nome": "Pallet 1,00 x 1,20 – Modelo 2",
-          "imagem": "img/produtos/estrados--pallet-1-00-x-1-20-modelo-2.webp"
+          "imagem": "img/produtos/estrados--pallet-1-00-x-1-20-modelo-2.webp",
+          "detalhe": "Pallet plástico de 1,00 x 1,20 m para armazenagem e movimentação de cargas."
         },
         {
           "nome": "Pallet Fechado 1,00 x 1,20",
-          "imagem": "img/produtos/estrados--pallet-fechado-1-00-x-1-20.webp"
+          "imagem": "img/produtos/estrados--pallet-fechado-1-00-x-1-20.webp",
+          "detalhe": "Pallet plástico com superfície fechada de 1,00 x 1,20 m, fácil de limpar, para alimentos e indústria."
         }
       ]
     },
@@ -738,39 +886,48 @@
       "produtos": [
         {
           "nome": "Cola Epóxi",
-          "imagem": "img/produtos/colas--cola-epoxi.webp"
+          "imagem": "img/produtos/colas--cola-epoxi.webp",
+          "detalhe": "Adesivo de alta resistência para colar metal, cerâmica, madeira e plástico."
         },
         {
           "nome": "Cola Cascorez",
-          "imagem": "img/produtos/colas--cola-cascorez.webp"
+          "imagem": "img/produtos/colas--cola-cascorez.webp",
+          "detalhe": "Cola branca para madeira, MDF e marcenaria."
         },
         {
           "nome": "Cola de Contato",
-          "imagem": "img/produtos/colas--cola-de-contato.webp"
+          "imagem": "img/produtos/colas--cola-de-contato.webp",
+          "detalhe": "Cola para borracha, couro, fórmica, laminados e estofados."
         },
         {
           "nome": "Cola Vinil",
-          "imagem": "img/produtos/colas--cola-vinil.webp"
+          "imagem": "img/produtos/colas--cola-vinil.webp",
+          "detalhe": "Cola para PVC, vinil e materiais plásticos."
         },
         {
           "nome": "Cola Instantânea TEK Bond",
-          "imagem": "img/produtos/colas--cola-instantanea-tek-bond.webp"
+          "imagem": "img/produtos/colas--cola-instantanea-tek-bond.webp",
+          "detalhe": "Cola instantânea para pequenos reparos em plástico, borracha, metal e cerâmica."
         },
         {
           "nome": "Cola de Contato Cascola",
-          "imagem": "img/produtos/colas--cola-de-contato-cascola.webp"
+          "imagem": "img/produtos/colas--cola-de-contato-cascola.webp",
+          "detalhe": "Cola de contato Cascola para borracha, couro, fórmica e estofados."
         },
         {
           "nome": "Lubrificante",
-          "imagem": "img/produtos/colas--lubrificante.webp"
+          "imagem": "img/produtos/colas--lubrificante.webp",
+          "detalhe": "Lubrificante para destravar, lubrificar e proteger peças contra a ferrugem."
         },
         {
           "nome": "Silicone Acético e Alta Temperatura",
-          "imagem": "img/produtos/colas--silicone-acetico-e-alta-temperatura.webp"
+          "imagem": "img/produtos/colas--silicone-acetico-e-alta-temperatura.webp",
+          "detalhe": "Silicone para vedação de vidros, pias e box, e versão para altas temperaturas."
         },
         {
           "nome": "Espuma Expansiva",
-          "imagem": "img/produtos/colas--espuma-expansiva.webp"
+          "imagem": "img/produtos/colas--espuma-expansiva.webp",
+          "detalhe": "Espuma de poliuretano para vedar frestas, fixar batentes e preencher vãos."
         }
       ]
     },
@@ -782,31 +939,38 @@
       "produtos": [
         {
           "nome": "Escova de Aço com Cabo",
-          "imagem": "img/produtos/ferramentas--escova-de-aco-com-cabo.webp"
+          "imagem": "img/produtos/ferramentas--escova-de-aco-com-cabo.webp",
+          "detalhe": "Escova de aço para remover ferrugem, tinta e sujeira pesada."
         },
         {
           "nome": "Escova de Aço sem Cabo",
-          "imagem": "img/produtos/ferramentas--escova-de-aco-sem-cabo.webp"
+          "imagem": "img/produtos/ferramentas--escova-de-aco-sem-cabo.webp",
+          "detalhe": "Escova de aço manual para remover ferrugem, tinta e sujeira pesada."
         },
         {
           "nome": "Martelos",
-          "imagem": "img/produtos/ferramentas--martelos.webp"
+          "imagem": "img/produtos/ferramentas--martelos.webp",
+          "detalhe": "Martelos para obra, marcenaria e reparos."
         },
         {
           "nome": "Trena 20 m",
-          "imagem": "img/produtos/ferramentas--trena-20m.webp"
+          "imagem": "img/produtos/ferramentas--trena-20m.webp",
+          "detalhe": "Trena de 20 metros para medições em obras e terrenos."
         },
         {
           "nome": "Trena 3 m",
-          "imagem": "img/produtos/ferramentas--trena-3m.webp"
+          "imagem": "img/produtos/ferramentas--trena-3m.webp",
+          "detalhe": "Trena compacta de 3 metros para o dia a dia."
         },
         {
           "nome": "Trena 50 m",
-          "imagem": "img/produtos/ferramentas--trena-50m.webp"
+          "imagem": "img/produtos/ferramentas--trena-50m.webp",
+          "detalhe": "Trena longa de 50 metros para obras, terrenos e áreas externas."
         },
         {
           "nome": "Trena 5 m",
-          "imagem": "img/produtos/ferramentas--trena-5m.webp"
+          "imagem": "img/produtos/ferramentas--trena-5m.webp",
+          "detalhe": "Trena de 5 metros para obras, marcenaria e uso doméstico."
         }
       ]
     }
