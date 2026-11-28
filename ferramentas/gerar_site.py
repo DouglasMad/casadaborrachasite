@@ -540,6 +540,16 @@ RewriteRule ^ferramentas/ - [F,L]
 </IfModule>
 """
     write(".htaccess", ht)
+
+    # mesmas regras para a Vercel (que ignora o .htaccess)
+    vercel = {
+        "redirects": [{"source": "/ferramentas/:path*", "destination": "/404.html", "permanent": False}]
+        + [{"source": f"/crbst_{k}.html", "destination": "/" + v.replace("index.html", ""), "permanent": True} for k, v in old.items()],
+        "headers": [
+            {"source": "/(img|assets)/(.*)", "headers": [{"key": "Cache-Control", "value": "public, max-age=2592000"}]},
+        ],
+    }
+    write("vercel.json", json.dumps(vercel, ensure_ascii=False, indent=2) + "\n")
     print(f"OK: {len(CATS)} categorias, {TOTAL} produtos -> {OUT}")
 
 

@@ -1,0 +1,100 @@
+{
+  "redirects": [
+    {
+      "source": "/ferramentas/:path*",
+      "destination": "/404.html",
+      "permanent": false
+    },
+    {
+      "source": "/crbst_1.html",
+      "destination": "/#lojas",
+      "permanent": true
+    },
+    {
+      "source": "/crbst_2.html",
+      "destination": "/#sobre",
+      "permanent": true
+    },
+    {
+      "source": "/crbst_3.html",
+      "destination": "/sinalizacao.html",
+      "permanent": true
+    },
+    {
+      "source": "/crbst_4.html",
+      "destination": "/rodas-e-rodizios.html",
+      "permanent": true
+    },
+    {
+      "source": "/crbst_5.html",
+      "destination": "/mangueiras.html",
+      "permanent": true
+    },
+    {
+      "source": "/crbst_6.html",
+      "destination": "/epis.html",
+      "permanent": true
+    },
+    {
+      "source": "/crbst_7.html",
+      "destination": "/fitas.html",
+      "permanent": true
+    },
+    {
+      "source": "/crbst_8.html",
+      "destination": "/pisos-e-tapetes.html",
+      "permanent": true
+    },
+    {
+      "source": "/crbst_9.html",
+      "destination": "/colas.html",
+      "permanent": true
+    },
+    {
+      "source": "/crbst_10.html",
+      "destination": "/ferramentas.html",
+      "permanent": true
+    },
+    {
+      "source": "/crbst_11.html",
+      "destination": "/plasticos-e-embalagens.html",
+      "permanent": true
+    },
+    {
+      "source": "/crbst_12.html",
+      "destination": "/espumas-e-enchimentos.html",
+      "permanent": true
+    },
+    {
+      "source": "/crbst_13.html",
+      "destination": "/lixeiras.html",
+      "permanent": true
+    },
+    {
+      "source": "/crbst_14.html",
+      "destination": "/produtos.html",
+      "permanent": true
+    },
+    {
+      "source": "/crbst_15.html",
+      "destination": "/estrados.html",
+      "permanent": true
+    },
+    {
+      "source": "/crbst_16.html",
+      "destination": "/material-de-limpeza.html",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(img|assets)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    }
+  ]
+}
